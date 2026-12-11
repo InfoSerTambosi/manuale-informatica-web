@@ -1,0 +1,327 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Informatica",
+    "section": "",
+    "text": "Prefazione\nQuesto manuale nasce con l’obiettivo di fornire agli studenti del corso serale un percorso organico di apprendimento dell’Informatica.\nLa trattazione integra conoscenze teoriche, esempi applicativi, attività di laboratorio ed esercizi.\nIl manuale è concepito come un’opera in continua evoluzione, disponibile sia in formato digitale sia in formato stampabile.",
+    "crumbs": [
+      "Prefazione"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "1  Introduzione",
+    "section": "",
+    "text": "This is a book created from markdown and executable code.\nSee Knuth (1984) for additional discussion of literate programming.\n\n\n\n\nKnuth, Donald E. 1984. «Literate Programming». Comput. J. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduzione</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/I-primo-periodo/index.html",
+    "href": "capitoli/I-primo-periodo/index.html",
+    "title": "Primo Periodo",
+    "section": "",
+    "text": "Presentazione\nClassi prima e seconda\nIntroduzione ai contenuti del primo periodo didattico.",
+    "crumbs": [
+      "Primo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/I-primo-periodo/index.html#competenze-attese",
+    "href": "capitoli/I-primo-periodo/index.html#competenze-attese",
+    "title": "Primo Periodo",
+    "section": "Competenze attese",
+    "text": "Competenze attese\n…",
+    "crumbs": [
+      "Primo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/I-primo-periodo/index.html#conoscenze",
+    "href": "capitoli/I-primo-periodo/index.html#conoscenze",
+    "title": "Primo Periodo",
+    "section": "Conoscenze",
+    "text": "Conoscenze\n…",
+    "crumbs": [
+      "Primo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/I-primo-periodo/index.html#abilità",
+    "href": "capitoli/I-primo-periodo/index.html#abilità",
+    "title": "Primo Periodo",
+    "section": "Abilità",
+    "text": "Abilità\n…",
+    "crumbs": [
+      "Primo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/index.html",
+    "href": "capitoli/II-secondo-periodo/index.html",
+    "title": "Secondo Periodo",
+    "section": "",
+    "text": "Presentazione\nClassi terza e quarta\nIntroduzione ai contenuti del secondo periodo didattico.",
+    "crumbs": [
+      "Secondo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/index.html#competenze-attese",
+    "href": "capitoli/II-secondo-periodo/index.html#competenze-attese",
+    "title": "Secondo Periodo",
+    "section": "Competenze attese",
+    "text": "Competenze attese\n…",
+    "crumbs": [
+      "Secondo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/index.html#conoscenze",
+    "href": "capitoli/II-secondo-periodo/index.html#conoscenze",
+    "title": "Secondo Periodo",
+    "section": "Conoscenze",
+    "text": "Conoscenze\n…",
+    "crumbs": [
+      "Secondo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/index.html#abilità",
+    "href": "capitoli/II-secondo-periodo/index.html#abilità",
+    "title": "Secondo Periodo",
+    "section": "Abilità",
+    "text": "Abilità\n…",
+    "crumbs": [
+      "Secondo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html",
+    "title": "2  Linguaggio SQL",
+    "section": "",
+    "text": "2.1 Introduzione\nLo studio del liguaggio SQL (Structured Query Language) è fondamentale per la gestione dei database relazionali. In questo capitolo, esploreremo le basi del linguaggio SQL, comprese le operazioni di creazione, lettura, aggiornamento e cancellazione dei dati (CRUD), nonché le query più comuni utilizzate per interrogare i database.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#dbms-e-strumenti",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#dbms-e-strumenti",
+    "title": "2  Linguaggio SQL",
+    "section": "2.2 DBMS e strumenti",
+    "text": "2.2 DBMS e strumenti\nTutti i comandi che verranno presentati ed analizzati in questo capitolo si basano sul DBMS SQLite. La maggior parte di essi, tuttavia, sono standard e funzionano anche con altri sistemi di gestione di database relazionali come MySQL, PostgreSQL, Oracle, SQL Server, ecc.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-ddl",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-ddl",
+    "title": "2  Linguaggio SQL",
+    "section": "2.3 Comandi DDL",
+    "text": "2.3 Comandi DDL",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-dml",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-dml",
+    "title": "2  Linguaggio SQL",
+    "section": "2.4 Comandi DML",
+    "text": "2.4 Comandi DML",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive",
+    "title": "2  Linguaggio SQL",
+    "section": "2.5 Funzioni SQLite aggiuntive",
+    "text": "2.5 Funzioni SQLite aggiuntive\nVediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive-1",
+    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive-1",
+    "title": "2  Linguaggio SQL",
+    "section": "2.6 Funzioni SQLite aggiuntive",
+    "text": "2.6 Funzioni SQLite aggiuntive\nVediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.\n\n2.6.1 strftime()\nLa funzione strftime() si usa per formattare un orario, una data o un valore datetime in base ad uno specifico formato. Ci permette ad esempio l’estrazione di parti specifiche di una data (anno, mese, giorno, etc.).\nSintassi della chiamata:\nstrftime( format_string , time_string [, modifier , … ] )\n\nformat_string: è una stringa che specifica il formato da applicare al valore time_string.\ntime_string: è una stringa che specifica il valore di data e ora. Per esempio, ‘now’ ritorna la data e l’ora corrente nel formato UTC.\nmodifier:\n\nogni modifier aggiunto applica una trasformazione al valore che sta alla sua sinistra.\nL’ordine di trasformazione è da sinistra a destra.\nstrftime() può accettare uno o più modifiers.\n\n\n\n\nFormat\nDescrizione\n\n\n\n\n%d\nday of the month: 01-31\n\n\n%e\nday of the month without leading zero like 1, 2, 3, … 31\n\n\n%f\nfractional seconds: SS.SSS\n\n\n%H\nhour: 00-24\n\n\n%I\nhour for 12-hour clock: 01-12\n\n\n%k\nhour without leading zero: 1, 2 … 24\n\n\n%j\nday of the year: 001-366\n\n\n%J\nJulian day number\n\n\n%m\nmonth: 01-12\n\n\n%M\nminute: 00-59\n\n\n%s\nseconds since 1970-01-01\n\n\n%S\nseconds: 00-59\n\n\n%w\nday of week 0-6 with Sunday==0\n\n\n%W\nweek of the year: 00-53\n\n\n%Y\nyear: 0000-9999\n\n\n%%\n%\n\n\n%p\nAM or PM\n\n\n%P\nam or pm\n\n\n\n\n\nEsempi\n\nEstrazione del giorno dalla data\nSELECT strftime('%d','2018-10-11');\n\nOutput: 11\nAltri esempi:\nSELECT strftime('%Y', CURRENT_DATE);\nSELECT strftime('%Y', 'now');\n\n\nEstrazione del mese dalla data\nSELECT strftime('%m','2018-10-11');\n\nOutput: 10\n\n\nEstrazione dell’anno dalla data\nSELECT strftime('%Y','2018-10-11');\n\nOutput: 2018\n\n\nEstrazione del giorno della settimana da una data\nSELECT strftime('%w','2018-10-11');\n\nOutput: 4\n\n\nEstrazione della settimana dell’anno da una data\nSELECT strftime('%W','2018-10-11');\n\nOutput: 41\n\n\nCalcolo degli anni di servizio di un impiegato\nSupponiamo di aver creato una tabella come in figura:\n\nPossiamo calcolare gli anni di servizio con questa query:\nSELECT \n    id, \n    name, \n    strftime('%Y','now') - strftime('%Y',joined_date) AS years_of_service\nFROM\n    employees;\n\n\n\nModificatori\n\n\n\nModifier\nDescrizione\n\n\n\n\n±NNN days\nAdds or subtracts the specified number of days to/from a date or datetime value.\n\n\n±NNN hours\nAdds or subtracts the specified number of hours to/from a datetime value.\n\n\n±NNN minutes\nAdds or subtracts the specified number of minutes to/from a datetime value.\n\n\n±NNN seconds\nAdds or subtracts the specified number of seconds to/from a datetime value.\n\n\n±NNN months\nAdds or subtracts the specified number of months to/from a date or datetime value.\n\n\n±NNN years\nAdds or subtracts the specified number of years to/from a date or datetime value.\n\n\n±HH:MM\nAdds or subtracts the specified offset in hours and minutes to/from a datetime value.\n\n\n±HH:MM:SS\nAdds or subtracts the specified offset in hours, minutes, and seconds to/from a datetime value.\n\n\n±HH:MM:SS.SSS\nAdds or subtracts the specified offset in hours, minutes, seconds, and milliseconds to/from a datetime value.\n\n\n±YYYY-MM-DD\nAdds or subtracts the specified date to/from a date or datetime value.\n\n\n±YYYY-MM-DD HH:MM\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS.SSS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\nstart of month\nReturns the first day of the month for a given date or datetime value.\n\n\nstart of year\nReturns the first day of the year for a given date or datetime value.\n\n\nstart of day\nReturns the start of the day (midnight) for a given date or datetime value.\n\n\nweekday N\nReturns the date of the first weekday (Sunday as 0, Monday as 1, etc.) that occurs on or after the specified date or datetime value.\n\n\nunixepoch\nReturns the date and time as the number of seconds since 1970-01-01 00:00:00 UTC.\n\n\njulianday\nReturns the Julian day number of a given date or datetime value.\n\n\nauto\nAutomatically detects the format of a date or datetime string and converts it to a datetime value.\n\n\nlocaltime\nConverts a datetime value from UTC to the local timezone.\n\n\nutc\nConverts a datetime value from the local timezone to UTC.\n\n\nsubsec\nReturns the subsecond part of a datetime value.\n\n\nsubsecond\nReturns the subsecond part of a datetime value as a fractional second.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/index.html",
+    "href": "capitoli/III-terzo-periodo/index.html",
+    "title": "Terzo Periodo",
+    "section": "",
+    "text": "Presentazione\nClasse quinta\nIntroduzione ai contenuti del terzo periodo didattico.",
+    "crumbs": [
+      "Terzo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/index.html#competenze-attese",
+    "href": "capitoli/III-terzo-periodo/index.html#competenze-attese",
+    "title": "Terzo Periodo",
+    "section": "Competenze attese",
+    "text": "Competenze attese\n…",
+    "crumbs": [
+      "Terzo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/index.html#conoscenze",
+    "href": "capitoli/III-terzo-periodo/index.html#conoscenze",
+    "title": "Terzo Periodo",
+    "section": "Conoscenze",
+    "text": "Conoscenze\n…",
+    "crumbs": [
+      "Terzo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/index.html#abilità",
+    "href": "capitoli/III-terzo-periodo/index.html#abilità",
+    "title": "Terzo Periodo",
+    "section": "Abilità",
+    "text": "Abilità\n…",
+    "crumbs": [
+      "Terzo Periodo"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html",
+    "title": "3  Analisi di un URL",
+    "section": "",
+    "text": "3.1 Anatomia dell’URL\nConsideriamo il seguente URL di Amazon:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nÈ interessante analizzarlo anche dal punto di vista strettamente informatico, perché Amazon utilizza una combinazione di parametri nel percorso (path) e parametri nella query string.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#anatomia-dellurl",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#anatomia-dellurl",
+    "title": "3  Analisi di un URL",
+    "section": "",
+    "text": "Figura 3.1: Componenti dell’URL di Amazon.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#analisi-dettagliata-delle-componenti",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#analisi-dettagliata-delle-componenti",
+    "title": "3  Analisi di un URL",
+    "section": "3.2 Analisi dettagliata delle componenti",
+    "text": "3.2 Analisi dettagliata delle componenti\n\n\n\nTabella 3.1: Componenti dell’URL e relativo significato.\n\n\n\n\n\n\n\n\n\nComponente\nSignificato\n\n\n\n\nhttps\nSchema di comunicazione HTTP protetto mediante TLS.\n\n\n://\nSeparatore tra lo schema e l’autorità.\n\n\nwww\nSottodominio.\n\n\namazon\nDominio di secondo livello.\n\n\n.it\nDominio di primo livello nazionale (ccTLD).\n\n\n/gp/product/\nPercorso applicativo utilizzato da Amazon per accedere alla scheda di un prodotto.\n\n\nB08N9X5S31\nASIN (Amazon Standard Identification Number), identificativo alfanumerico del prodotto, composto da 10 caratteri.\n\n\n/ref=ox_sc_act_title_2\nCodice di tracciamento della navigazione interna.\n\n\n?\nDelimitatore di inizio della query string.\n\n\nsmid=A11IL2PNWYJU7H\nIdentificativo del venditore associato all’offerta.\n\n\n&\nSeparatore dei parametri della query string.\n\n\nth=1\nFlag applicativo interno, apparentemente legato alla gestione delle varianti del prodotto.\n\n\n\n\n\n\nNon sono presenti una porta esplicita (viene utilizzata quella predefinita di HTTPS, ossia la 443) né un frammento di navigazione (introdotto normalmente dal carattere #).",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#decodifica-di-refox_sc_act_title_2",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#decodifica-di-refox_sc_act_title_2",
+    "title": "3  Analisi di un URL",
+    "section": "3.3 Decodifica di ref=ox_sc_act_title_2",
+    "text": "3.3 Decodifica di ref=ox_sc_act_title_2\nAmazon utilizza i cosiddetti referral tag, o ref tag, per classificare la provenienza del traffico e analizzare i percorsi di navigazione degli utenti all’interno del sito.\nIl codice in questione può essere scomposto come illustrato nella Figura 3.2.\n\n\n\n\n\n\nFigura 3.2: Possibile decodifica del referral tag.\n\n\n\nPertanto, il significato complessivo più probabile è:\n“l’utente ha raggiunto la scheda del prodotto cliccando sul titolo di un articolo presente nella sezione attiva del carrello, associato all’indice 2.”\n\n\n\n\n\n\nNotaLimiti dell’interpretazione\n\n\n\nPreciso che non ho trovato una documentazione ufficiale di Amazon che descriva la codifica di ciascuna sottostringa. La decodifica è quindi deduttiva, sebbene coerente con altri riferimenti effettivamente utilizzati da Amazon.\n\n\nPer esempio:\n\n\n\nTabella 3.2: Esempi di codici di tracciamento e loro interpretazione.\n\n\n\n\n\n\n\n\n\nCodice\nProbabile significato\n\n\n\n\nox_sc_act_title_2\nClic sul titolo di un prodotto nel carrello attivo.\n\n\nox_sc_saved_title_9\nClic sul titolo di un prodotto salvato per dopo.\n\n\nox_sc_saved_image_5\nClic sull’immagine di un prodotto salvato per dopo.\n\n\nsr_1_3\nRiferimento a un risultato della ricerca.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#una-particolarità-sintattica-interessante",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#una-particolarità-sintattica-interessante",
+    "title": "3  Analisi di un URL",
+    "section": "3.4 Una particolarità sintattica interessante",
+    "text": "3.4 Una particolarità sintattica interessante\nBenché ref=ox_sc_act_title_2 abbia la forma di una coppia chiave-valore, formalmente non è un parametro della query string. Fa parte del path. Possiamo verificarlo molto semplicemente utilizzando JavaScript, attraverso la classe nativa URL:\nconst url = new URL(\n    \"https://www.amazon.it/gp/product/B08N9X5S31/\" +\n    \"ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\"\n);\n\nconsole.log(url.protocol);\nconsole.log(url.hostname);\nconsole.log(url.pathname);\nconsole.log(url.search);\nconsole.log(url.searchParams.get(\"ref\"));\nconsole.log(url.searchParams.get(\"smid\"));\nRisultato:\nhttps:\nwww.amazon.it\n/gp/product/B08N9X5S31/ref=ox_sc_act_title_2\n?smid=A11IL2PNWYJU7H&th=1\nnull\nA11IL2PNWYJU7H\nCome puoi vedere, searchParams.get(\"ref\") restituisce null.\nÈ una precisa scelta architetturale dell’applicazione web di Amazon, non una caratteristica del protocollo HTTP.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-smid",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-smid",
+    "title": "3  Analisi di un URL",
+    "section": "3.5 Il parametro smid",
+    "text": "3.5 Il parametro smid\nsmid=A11IL2PNWYJU7H\nIdentifica il venditore (merchant) associato al prodotto.\nRicordiamo che uno stesso ASIN può essere associato a offerte commerciali di venditori differenti. Il parametro smid permette ad Amazon di contestualizzare la richiesta rispetto a uno specifico venditore.\nRimuovendolo potresti quindi visualizzare lo stesso prodotto, ma con condizioni commerciali differenti: prezzo, venditore, disponibilità e spedizione.\nNon lo considererei un puro parametro di tracciamento.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-th1",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-th1",
+    "title": "3  Analisi di un URL",
+    "section": "3.6 Il parametro th=1",
+    "text": "3.6 Il parametro th=1\nth=1\nÈ un parametro frequentemente presente negli URL delle schede prodotto Amazon, associato alla gestione delle varianti del prodotto, per esempio colore, taglia o configurazione.\nNon ho però trovato una specifica ufficiale che consenta di stabilire con certezza il significato esatto del nome th e del relativo valore 1.\nGeneralmente è possibile rimuoverlo senza compromettere l’accesso alla scheda del prodotto.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#quanto-è-invasivo-questo-tracciamento",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#quanto-è-invasivo-questo-tracciamento",
+    "title": "3  Analisi di un URL",
+    "section": "3.7 Quanto è invasivo questo tracciamento?",
+    "text": "3.7 Quanto è invasivo questo tracciamento?\nIl riferimento ref=ox_sc_act_title_2, preso isolatamente:\n\nnon identifica univocamente l’utente;\nnon contiene un identificativo di sessione;\nnon contiene un identificativo del carrello;\nnon costituisce un codice di affiliazione commerciale;\nidentifica principalmente il contesto di provenienza della navigazione.\n\nNaturalmente Amazon può correlare questa informazione con altri dati trasmessi dal client (come i cookie di sessione e lo user agent), con informazioni ricavate dalla connessione di rete (come l’indirizzo IP) e con dati elaborati o registrati dal server (come l’identità dell’utente autenticato e il timestamp di ricezione della richiesta).\n\n\n\n\n\n\nFigura 3.3: Dati trasmessi dal client e dati ricavati o registrati dal server.\n\n\n\nLa rimozione del riferimento elimina quindi una specifica informazione di tracciamento, ma non impedisce il tracciamento complessivo della navigazione.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#ripulire-lurl",
+    "href": "capitoli/III-terzo-periodo/01-analisi-url.html#ripulire-lurl",
+    "title": "3  Analisi di un URL",
+    "section": "3.8 Ripulire l’URL",
+    "text": "3.8 Ripulire l’URL\nURL originale:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nURL senza riferimento di tracciamento e flag th:\nhttps://www.amazon.it/gp/product/B08N9X5S31?smid=A11IL2PNWYJU7H\nURL minimale:\nhttps://www.amazon.it/dp/B08N9X5S31\nLa forma /dp/ASIN è la forma breve standard utilizzata per indirizzare direttamente una scheda prodotto Amazon. È quella che consiglio di utilizzare abitualmente quando si condividono collegamenti a prodotti.\nIn definitiva, questo URL costituisce un ottimo esempio di come un’applicazione web possa utilizzare l’indirizzo di una risorsa non soltanto per identificare la risorsa stessa, ma anche per trasmettere metadati commerciali, informazioni sullo stato applicativo e dati di telemetria relativi al comportamento dell’utente.",
+    "crumbs": [
+      "Terzo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "4  Summary",
+    "section": "",
+    "text": "In summary, this book has no content whatsoever.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "Knuth, Donald E. 1984. “Literate Programming.” Comput.\nJ. (USA) 27 (2): 97–111. https://doi.org/10.1093/comjnl/27.2.97.",
+    "crumbs": [
+      "References"
+    ]
+  }
+]
