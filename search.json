@@ -100,69 +100,113 @@
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html",
-    "title": "2  Linguaggio SQL",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html",
+    "title": "2  Programmazione",
     "section": "",
-    "text": "2.1 Introduzione\nLo studio del liguaggio SQL (Structured Query Language) è fondamentale per la gestione dei database relazionali. In questo capitolo, esploreremo le basi del linguaggio SQL, comprese le operazioni di creazione, lettura, aggiornamento e cancellazione dei dati (CRUD), nonché le query più comuni utilizzate per interrogare i database.",
+    "text": "2.1 Introduzione\nAffronteremo il tema della programmazione utilizzando i tre pilastri fondamentali che fanno funzionare il web: html, CSS e Javascript. I primi due ci permetteranno di realizzare delle comode interfacce grafiche completamente personalizzabili mentre il terzo è un linguaggio di programmazione completo e moderno, tramite il quale potremo rendere “vive” le nostre interfacce web.\nLa maggior parte dei contenuti di questo capitolo sono stati preparati prelevando e traducendo materiale dalle seguenti fonti:",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#dbms-e-strumenti",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#dbms-e-strumenti",
-    "title": "2  Linguaggio SQL",
-    "section": "2.2 DBMS e strumenti",
-    "text": "2.2 DBMS e strumenti\nTutti i comandi che verranno presentati ed analizzati in questo capitolo si basano sul DBMS SQLite. La maggior parte di essi, tuttavia, sono standard e funzionano anche con altri sistemi di gestione di database relazionali come MySQL, PostgreSQL, Oracle, SQL Server, ecc.",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html#introduzione",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html#introduzione",
+    "title": "2  Programmazione",
+    "section": "",
+    "text": "W3Schools (HTML)\nW3Schools (CSS)\nW3Schools (JavaScript)",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-ddl",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-ddl",
-    "title": "2  Linguaggio SQL",
-    "section": "2.3 Comandi DDL",
-    "text": "2.3 Comandi DDL",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html#strumenti",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html#strumenti",
+    "title": "2  Programmazione",
+    "section": "2.2 Strumenti",
+    "text": "2.2 Strumenti",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-dml",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#comandi-dml",
-    "title": "2  Linguaggio SQL",
-    "section": "2.4 Comandi DML",
-    "text": "2.4 Comandi DML",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html#html",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html#html",
+    "title": "2  Programmazione",
+    "section": "2.3 HTML",
+    "text": "2.3 HTML",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive",
-    "title": "2  Linguaggio SQL",
-    "section": "2.5 Funzioni SQLite aggiuntive",
-    "text": "2.5 Funzioni SQLite aggiuntive\nVediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html#css",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html#css",
+    "title": "2  Programmazione",
+    "section": "2.4 CSS",
+    "text": "2.4 CSS",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
     ]
   },
   {
-    "objectID": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive-1",
-    "href": "capitoli/II-secondo-periodo/Linguaggio-SQL.html#funzioni-sqlite-aggiuntive-1",
-    "title": "2  Linguaggio SQL",
-    "section": "2.6 Funzioni SQLite aggiuntive",
-    "text": "2.6 Funzioni SQLite aggiuntive\nVediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.\n\n2.6.1 strftime()\nLa funzione strftime() si usa per formattare un orario, una data o un valore datetime in base ad uno specifico formato. Ci permette ad esempio l’estrazione di parti specifiche di una data (anno, mese, giorno, etc.).\nSintassi della chiamata:\nstrftime( format_string , time_string [, modifier , … ] )\n\nformat_string: è una stringa che specifica il formato da applicare al valore time_string.\ntime_string: è una stringa che specifica il valore di data e ora. Per esempio, ‘now’ ritorna la data e l’ora corrente nel formato UTC.\nmodifier:\n\nogni modifier aggiunto applica una trasformazione al valore che sta alla sua sinistra.\nL’ordine di trasformazione è da sinistra a destra.\nstrftime() può accettare uno o più modifiers.\n\n\n\n\nFormat\nDescrizione\n\n\n\n\n%d\nday of the month: 01-31\n\n\n%e\nday of the month without leading zero like 1, 2, 3, … 31\n\n\n%f\nfractional seconds: SS.SSS\n\n\n%H\nhour: 00-24\n\n\n%I\nhour for 12-hour clock: 01-12\n\n\n%k\nhour without leading zero: 1, 2 … 24\n\n\n%j\nday of the year: 001-366\n\n\n%J\nJulian day number\n\n\n%m\nmonth: 01-12\n\n\n%M\nminute: 00-59\n\n\n%s\nseconds since 1970-01-01\n\n\n%S\nseconds: 00-59\n\n\n%w\nday of week 0-6 with Sunday==0\n\n\n%W\nweek of the year: 00-53\n\n\n%Y\nyear: 0000-9999\n\n\n%%\n%\n\n\n%p\nAM or PM\n\n\n%P\nam or pm\n\n\n\n\n\nEsempi\n\nEstrazione del giorno dalla data\nSELECT strftime('%d','2018-10-11');\n\nOutput: 11\nAltri esempi:\nSELECT strftime('%Y', CURRENT_DATE);\nSELECT strftime('%Y', 'now');\n\n\nEstrazione del mese dalla data\nSELECT strftime('%m','2018-10-11');\n\nOutput: 10\n\n\nEstrazione dell’anno dalla data\nSELECT strftime('%Y','2018-10-11');\n\nOutput: 2018\n\n\nEstrazione del giorno della settimana da una data\nSELECT strftime('%w','2018-10-11');\n\nOutput: 4\n\n\nEstrazione della settimana dell’anno da una data\nSELECT strftime('%W','2018-10-11');\n\nOutput: 41\n\n\nCalcolo degli anni di servizio di un impiegato\nSupponiamo di aver creato una tabella come in figura:\n\nPossiamo calcolare gli anni di servizio con questa query:\nSELECT \n    id, \n    name, \n    strftime('%Y','now') - strftime('%Y',joined_date) AS years_of_service\nFROM\n    employees;\n\n\n\nModificatori\n\n\n\nModifier\nDescrizione\n\n\n\n\n±NNN days\nAdds or subtracts the specified number of days to/from a date or datetime value.\n\n\n±NNN hours\nAdds or subtracts the specified number of hours to/from a datetime value.\n\n\n±NNN minutes\nAdds or subtracts the specified number of minutes to/from a datetime value.\n\n\n±NNN seconds\nAdds or subtracts the specified number of seconds to/from a datetime value.\n\n\n±NNN months\nAdds or subtracts the specified number of months to/from a date or datetime value.\n\n\n±NNN years\nAdds or subtracts the specified number of years to/from a date or datetime value.\n\n\n±HH:MM\nAdds or subtracts the specified offset in hours and minutes to/from a datetime value.\n\n\n±HH:MM:SS\nAdds or subtracts the specified offset in hours, minutes, and seconds to/from a datetime value.\n\n\n±HH:MM:SS.SSS\nAdds or subtracts the specified offset in hours, minutes, seconds, and milliseconds to/from a datetime value.\n\n\n±YYYY-MM-DD\nAdds or subtracts the specified date to/from a date or datetime value.\n\n\n±YYYY-MM-DD HH:MM\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS.SSS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\nstart of month\nReturns the first day of the month for a given date or datetime value.\n\n\nstart of year\nReturns the first day of the year for a given date or datetime value.\n\n\nstart of day\nReturns the start of the day (midnight) for a given date or datetime value.\n\n\nweekday N\nReturns the date of the first weekday (Sunday as 0, Monday as 1, etc.) that occurs on or after the specified date or datetime value.\n\n\nunixepoch\nReturns the date and time as the number of seconds since 1970-01-01 00:00:00 UTC.\n\n\njulianday\nReturns the Julian day number of a given date or datetime value.\n\n\nauto\nAutomatically detects the format of a date or datetime string and converts it to a datetime value.\n\n\nlocaltime\nConverts a datetime value from UTC to the local timezone.\n\n\nutc\nConverts a datetime value from the local timezone to UTC.\n\n\nsubsec\nReturns the subsecond part of a datetime value.\n\n\nsubsecond\nReturns the subsecond part of a datetime value as a fractional second.",
+    "objectID": "capitoli/II-secondo-periodo/Programmazione.html#javascript",
+    "href": "capitoli/II-secondo-periodo/Programmazione.html#javascript",
+    "title": "2  Programmazione",
+    "section": "2.5 Javascript",
+    "text": "2.5 Javascript\n\n2.5.1 Tipi di dati e variabili\n\nLe variabili\n\nIn programmazione una variabile si può immaginare come una scatola nella memoria del PC, dove si possono conservare, leggere e manipolare dati.\nOgni “scatola” ha un’etichetta ( nome della variabile ) che permette al programmatore di riferirsi a quella specifica scatola quando scrive il codice.\nAssegnare un valore ad una variabile significa scrivere un valore dentro la “scatola”\nNelle variabili posso memorizzare dati che poi utilizzerò all’interno del programma, in varie parti del programma stesso.\nPosso mantenere in memoria i risultati parziali e finali durante l’elaborazione di un algoritmo.\nTramite istruzioni condizionali, le variabili influenzano le decisioni nel flusso di esecuzione del codice.\nIn Javascript esiste un operatore specifico per fare un’assegnazione, ovvero il simbolo “=”\nEsempio: let msg = \"Questa è una stringa\";\nLe variabili possono contenere diversi tipi di dati, tra cui:\n\n\n\nTipo\nValori\n\n\n\n\nNumeri\nInteri (1,2,3,..) o numeri con la virgola (3.14, 2.34, etc.)\n\n\nStringhe\nSequenze di caratteri alfanumerici\n\n\nBooleani\nvalori veri o falsi (true / false )\n\n\nOggetti\nCollezioni di dati e funzioni\n\n\nArray\nListe ordinate di valori\n\n\n\n\n\n\nDefinizione (let)\n\nInizialmente esisteva un unico modo per dichiarare una variabile, ovvero tramite la keyword var .\nA partire dal 2015 (ECMAScript 2015 - ES6) è stata introdotta la parola chiave let .\nDichiarazione: si scrive la parola chiave let seguita dal nome della variabile e, se necessario, da un’assegnazione iniziale. Es:let età = 25;\nL’ambito di validità di una variabile dichiarata con let è quello del blocco in cui è stata definita.\nNon è possibile dichiarare nuovamente una variabile nello stesso blocco di codice.\nÉ possibile assegnarle un nuovo valore in qualsiasi momento.\nCon let posso dichiarare una variabile senza assegnarle un valore iniziale. Es:\nlet MiaVariabile;\nIn tal caso il valore iniziale sarà undefined .\nNB: la dichiarazione di una variabile non prevede la specificazione del tipo di dato (Javascript non è fortemente tipizzato come altri linguaggi).\n\n\n\nDefinizione (const)\n\nconst è la contrazione di “constant value”, ovvero “valore costante”, che non cambia.\nQuando si usa const si deve assegnare un valore iniziale alla variabile . Es:\nconst ANNO_NASCITA = 1990;\nuna variabile const non può essere modificata con un nuovo valore\nNB: se si tratta di un oggetto o di un vettore, sarà possibile modificare le proprietà e i suoi elementi interni (vedremo successivamente)\nanche const ha un ambito di validità a livello di blocco, esattamente come let.\n\n\n\nDefinizione (var)\n\nEsiste un altro modo di dichiarare una variabile, attraverso la keyword var.\nPrima del 2015 era l’unico modo di dichiarare una variabile.\nnon serve fornire un valore iniziale (undefined di default).\nLe variabili dichiarate con var al di fuori delle funzioni hanno uno scope globale (sono accessibili da qualsiasi parte del codice all’interno dello stesso contesto di esecuzione).\nPossono essere ridefinite in qualsiasi punto\nCon var le variabili sono soggette ad hoisting (Javascript “alza” silenziosamente la dichiarazione della variabile all’inizio del suo scope). ATTENZIONE: questa pratica potrebbe dar luogo a molti fenomeni inaspettati!\nRiassumendo: ATTENZIONE! utilizzare con cautela ed il meno possibile variabili di tipo var.\n\n\n\nTipizzazione dinamica\n\nIn Javascript le variabili sono tipizzate in modo dinamico.\nQuesto significa che possiamo inizialmente assegnare loro un valore di un certo tipo di dato e, successivamente, assegnare loro un valore di un tipo di dato diverso.\nlet x = 10;    // qui x è di tipo Number . . . . \nx = \"Testo\"    // qui x è di tipo String\n\n\n\nTipi di dato primitivi\n\nI tipi di dati rappresentano le diverse categorie di dati che possono essere manipolate all’interno di un programma.\nOgni tipo di dato ha specifiche proprietà e comportamenti associati.\nI tipi primitivi sono i mattoni fondamentali del linguaggio e sono i seguenti: Number , String , Boolean , Undefined , Null, BigInt, Symbol, Object.\n\n\n\n\nTipi di dati gestiti da Javascript.\n\n\n\nNumber\n\nRappresenta sia numeri interi che con la virgola.\nRappresenta valori da -Infinity a Infinity\nComprende anche il valore speciale NaN (Not a Number).\nEsempi:\nlet età = 25; \nlet peso = 70.5;\n\n\n\nString\n\nLe stringhe sono sequenze di caratteri utilizzate per rappresentare informazioni testuali.\nLe stringhe si possono delimitare con apice singolo (’), doppio (“) o con backtick (`).\nIl backtick permette di concatenare in modo veloce stringhe di caratteri con valori di variabili.\nEsempi:\nconst msg1 = \"Ciao\"; \nconst msg2 = 'Arrivederci';\nconst x = 3.14; \nconst msg3 = `Il pigreco vale ${x}`;\n\n\n\nBoolean\nÉ un tipo di dato elementare che può assumere solo due valori: true / false.\nlet Flag = true;\n\n\nUndefined\nIndica una variabile che è stata dichiarata ma non inizializzata.\nlet miaVar; \nconsole.log( miaVar );   // visualizza \"undefined\"\n\n\nBigInt\n\nTutti i numeri in JavaScript sono memorizzati in formato 64-bit floating-point (IEEE 754 standard).\nIn JavaScript gli interi sono rappresentati in modo accurato solo fino a 15 cifre\nBigInt è un nuovo tipo (ES2020) che può essere usato per memorizzare interi che sono troppo grandi per essere rappresentati con il normale Number.\nEsempi di utilizzo:\nlet x = 1234567890123456789012345n; \nlet y = BigInt(1234567890123456789012345);\n\n\n\nObjects\nNella vita reale gli oggetti sono cose tipo: case, macchine, persone, animali, etc. . Ecco un esempio di oggetto:\n\n\n\nProprietà e metodi di un oggetto.\n\n\nUna macchina reale ha:\n\nproprietà come weight and color,\nmetodi , come start() e stop().\nUn oggetto è una collezione di proprietà\nLe proprietà sono la parte più importante dei JavaScript objects.\nLe proprietà si possono modificare, aggiungere, cancellare, e alcune di esse possono essere read-only.\nI metodi sono azioni che si possono eseguire sugli oggetti.\nUn metodo è la definizione di una funzione, memorizzata nell’oggetto come il valore di una proprietà.\n\n\n\n\n\n2.5.2 Gli oggetti in javascript\nIn Javascript una variabile può essere di due tipi: - di tipo primitivo (String, Number, Boolean, etc.); - di tipo Object.\nIl tipo Object è un contenitore che al suo interno può contenere elementi di tipo diverso.\nGli oggetti in Javascript sono strutture dati complesse che - in quelache modo - estendono e vanno oltre i tipi primitivi.\n\nDichiarazione\nGli oggetti, in javascript, si possono dichiarare in vari modi. Quello più semplice è attraverso l’uso di object literals.\n\nUn object literal è una lista di proprietà poste tra parentesi graffe { };\nle proprietà sono elencate come coppie key:value separate da virgole;\nEsempio:\n// Create an Object\nconst person = {\n    firstName: \"John\",\n    lastName: \"Doe\",\n    age: 50,\n    eyeColor: \"blue\"\n};\n\n\n\nCopia di un oggetto\nÉ possibile creare un nuovo oggetto partendo da uno già esistente utilizzando il metodo Object.create(). Si ottiene un riferimento ad una copia dell’oggetto di partenza.\nEsempio:\n// Crea an Object:\nconst persona1 = {\n  nome: \"Paolo\",\n  cognome: \"Rossi\"\n};\n\n// Create new Object\nconst persona2 = Object.create( persona1 );\npersona2.nome = \"Marco\";\n\n\n\n\n\n\nAvvisoAttenzione\n\n\n\nNon confondere l’operatore di assegnazione = con Object.create(), non sono la stessa cosa.\nNon posso scrivere:\nconst persona2 = persona1;\nQuello che otterrei sarebbero due riferimenti allo stesso oggetto nella memoria del calcolatore. Modifiche a persona2 sono anche modifiche di persona1. Gli oggetti sono gestiti per riferimento in javascript, e non per copia.\n\n\n\n\nMetodi di un oggetto\nCon la parola metodi si intendono le azioni che un oggetto può compiere. Nei fatti si tratta di funzioni che sono memorizzate nell’oggetto come proprietà.\nEsempio:\nconst persona = {\n  nome: \"John\",\n  cognome: \"Doe\",\n  anni: 50,\n  nomeCompleto: function() {\n    return this.nome + \" \" + this.cognome;\n  }\n};\n\nlet Nome1 = persona.nomeCompleto();\n\n\nParola chiave this\nAll’interno di un metodo, this è un riferimento implicito all’oggetto stesso. Nell’esempio precedente this.nome significa “il valore della proprietà nome di quell’oggetto.”.\n\n\nAccesso ai metodi\n\nper chiamare un metodo bisogna aggiungere le parentesi ();\nsenza le parentesi quello che viene restituito è la definizione della funzione stessa.\ni metodi, in javascript, sono gestiti - a loro volta - come oggetti.\n\nEsempio:\n// Create an Object\nconst person = {\n  firstName: \"John\",\n  lastName: \"Doe\",\n  age: 50,\n  fullName: function() {\n    return this.firstName + \" \" + this.lastName;\n  }\n};\n\nconsole.log( person.fullname() );\nconsole.log( person.fullName );\nSi ottiene come output:\nJohn Doe\nƒ () {\n    return this.firstName + \" \" + this.lastName;\n}\n\n\nAggiungere metodi ad un oggetto\nPuoi aggiungere un nuovo metodo ad un oggetto in qualsiasi momento assegnando una funzione ad una nuova proprietà.\nEsempio:\nperson.uppercaseName = function () {\n  return (this.firstName + \" \" + this.lastName).toUpperCase();\n};\n\n\nRicapitolando\n\nI metodi di un oggetto sono funzioni memorizzate come proprietà dell’oggetto;\nla chiamata di un metodo si fa con le parentesi ();\nall’interno dei metodi this è il riferimento implicito all’oggetto stesso;\nsi possono aggiungere nuovi metodi ad un oggetto assegnando funzioni a nuove sue proprietà.",
     "crumbs": [
       "Secondo Periodo",
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Linguaggio SQL</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Programmazione</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Database.html",
+    "href": "capitoli/II-secondo-periodo/Database.html",
+    "title": "3  Database",
+    "section": "",
+    "text": "3.1 Introduzione\nLo studio del liguaggio SQL (Structured Query Language) è fondamentale per la gestione dei database relazionali. In questo capitolo, esploreremo le basi del linguaggio SQL, comprese le operazioni di creazione, lettura, aggiornamento e cancellazione dei dati (CRUD), nonché le query più comuni utilizzate per interrogare i database.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Database</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Database.html#dbms-e-strumenti",
+    "href": "capitoli/II-secondo-periodo/Database.html#dbms-e-strumenti",
+    "title": "3  Database",
+    "section": "3.2 DBMS e strumenti",
+    "text": "3.2 DBMS e strumenti\nTutti i comandi che verranno presentati ed analizzati in questo capitolo si basano sul DBMS SQLite. La maggior parte di essi, tuttavia, sono standard e funzionano anche con altri sistemi di gestione di database relazionali come MySQL, PostgreSQL, Oracle, SQL Server, ecc.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Database</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Database.html#linguaggio-sql",
+    "href": "capitoli/II-secondo-periodo/Database.html#linguaggio-sql",
+    "title": "3  Database",
+    "section": "3.3 Linguaggio SQL",
+    "text": "3.3 Linguaggio SQL\n\n3.3.1 Comandi DDL\n\n\n3.3.2 Comandi DML",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Database</span>"
+    ]
+  },
+  {
+    "objectID": "capitoli/II-secondo-periodo/Database.html#funzioni-sqlite-aggiuntive",
+    "href": "capitoli/II-secondo-periodo/Database.html#funzioni-sqlite-aggiuntive",
+    "title": "3  Database",
+    "section": "3.4 Funzioni SQLite aggiuntive",
+    "text": "3.4 Funzioni SQLite aggiuntive\nVediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.\n\n3.4.1 strftime()\nLa funzione strftime() si usa per formattare un orario, una data o un valore datetime in base ad uno specifico formato. Ci permette ad esempio l’estrazione di parti specifiche di una data (anno, mese, giorno, etc.).\nSintassi della chiamata:\nstrftime( format_string , time_string [, modifier , … ] )\n\nformat_string: è una stringa che specifica il formato da applicare al valore time_string.\ntime_string: è una stringa che specifica il valore di data e ora. Per esempio, ‘now’ ritorna la data e l’ora corrente nel formato UTC.\nmodifier:\n\nogni modifier aggiunto applica una trasformazione al valore che sta alla sua sinistra.\nL’ordine di trasformazione è da sinistra a destra.\nstrftime() può accettare uno o più modifiers.\n\n\n\n\nFormat\nDescrizione\n\n\n\n\n%d\nday of the month: 01-31\n\n\n%e\nday of the month without leading zero like 1, 2, 3, … 31\n\n\n%f\nfractional seconds: SS.SSS\n\n\n%H\nhour: 00-24\n\n\n%I\nhour for 12-hour clock: 01-12\n\n\n%k\nhour without leading zero: 1, 2 … 24\n\n\n%j\nday of the year: 001-366\n\n\n%J\nJulian day number\n\n\n%m\nmonth: 01-12\n\n\n%M\nminute: 00-59\n\n\n%s\nseconds since 1970-01-01\n\n\n%S\nseconds: 00-59\n\n\n%w\nday of week 0-6 with Sunday==0\n\n\n%W\nweek of the year: 00-53\n\n\n%Y\nyear: 0000-9999\n\n\n%%\n%\n\n\n%p\nAM or PM\n\n\n%P\nam or pm\n\n\n\n\n\nEsempi\n\nEstrazione del giorno dalla data\nSELECT strftime('%d','2018-10-11');\n\nOutput: 11\nAltri esempi:\nSELECT strftime('%Y', CURRENT_DATE);\nSELECT strftime('%Y', 'now');\n\n\nEstrazione del mese dalla data\nSELECT strftime('%m','2018-10-11');\n\nOutput: 10\n\n\nEstrazione dell’anno dalla data\nSELECT strftime('%Y','2018-10-11');\n\nOutput: 2018\n\n\nEstrazione del giorno della settimana da una data\nSELECT strftime('%w','2018-10-11');\n\nOutput: 4\n\n\nEstrazione della settimana dell’anno da una data\nSELECT strftime('%W','2018-10-11');\n\nOutput: 41\n\n\nCalcolo degli anni di servizio di un impiegato\nSupponiamo di aver creato una tabella come in figura:\n\nPossiamo calcolare gli anni di servizio con questa query:\nSELECT \n    id, \n    name, \n    strftime('%Y','now') - strftime('%Y',joined_date) AS years_of_service\nFROM\n    employees;\n\n\n\nModificatori\n\n\n\nModifier\nDescrizione\n\n\n\n\n±NNN days\nAdds or subtracts the specified number of days to/from a date or datetime value.\n\n\n±NNN hours\nAdds or subtracts the specified number of hours to/from a datetime value.\n\n\n±NNN minutes\nAdds or subtracts the specified number of minutes to/from a datetime value.\n\n\n±NNN seconds\nAdds or subtracts the specified number of seconds to/from a datetime value.\n\n\n±NNN months\nAdds or subtracts the specified number of months to/from a date or datetime value.\n\n\n±NNN years\nAdds or subtracts the specified number of years to/from a date or datetime value.\n\n\n±HH:MM\nAdds or subtracts the specified offset in hours and minutes to/from a datetime value.\n\n\n±HH:MM:SS\nAdds or subtracts the specified offset in hours, minutes, and seconds to/from a datetime value.\n\n\n±HH:MM:SS.SSS\nAdds or subtracts the specified offset in hours, minutes, seconds, and milliseconds to/from a datetime value.\n\n\n±YYYY-MM-DD\nAdds or subtracts the specified date to/from a date or datetime value.\n\n\n±YYYY-MM-DD HH:MM\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS.SSS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\nstart of month\nReturns the first day of the month for a given date or datetime value.\n\n\nstart of year\nReturns the first day of the year for a given date or datetime value.\n\n\nstart of day\nReturns the start of the day (midnight) for a given date or datetime value.\n\n\nweekday N\nReturns the date of the first weekday (Sunday as 0, Monday as 1, etc.) that occurs on or after the specified date or datetime value.\n\n\nunixepoch\nReturns the date and time as the number of seconds since 1970-01-01 00:00:00 UTC.\n\n\njulianday\nReturns the Julian day number of a given date or datetime value.\n\n\nauto\nAutomatically detects the format of a date or datetime string and converts it to a datetime value.\n\n\nlocaltime\nConverts a datetime value from UTC to the local timezone.\n\n\nutc\nConverts a datetime value from the local timezone to UTC.\n\n\nsubsec\nReturns the subsecond part of a datetime value.\n\n\nsubsecond\nReturns the subsecond part of a datetime value as a fractional second.\n\n\n\n\n\n\n3.4.2 julianday()\nFunzione che permette di convertire date e orari in Julian-day numbers.\n\nIntroduzione\nJulian day è un conteggio ininterrotto di giorni a partire dall’inizio del Julian period, cominciato il giorno 1 gennaio del 4713 a.C..\nQuesti numeri sono molto comodi perchè ci danno un modo uniforme per rappresentare le date, indipendentemente dai diversi tipi di calendari e dalla complessità degli anni bisestili.\nI Julian Day numbers, ad esempio, sono molto usati in astronomia e in ricerca storica in quanto sono un comodo riferimento per datare gli eventi o i fenomeni astronomici.\nIn SQLite la funzione julianday() permette di trasformare date e orari in julian day numbers.\nSintassi della chiamata:\njulianday(date_string, [modifier], [modifier], ...)\ndate_string è la data che voglio elaborare, modifier è un argomento opzionale per customizzare il comportamento della funzione.\njulianday() restituisce un numero con la virgola che rappresenta quanti giorni e frazione di giorno sono trascorsi dalle ore 00:00:00 del 24 Novembre 4714 AC (ora di Greenwich).\n\n\nModificatori\n\n\n\nModifier\nDescrizione\n\n\n\n\n±NNN days\nAdds or subtracts the specified number of days to/from a date or datetime value.\n\n\n±NNN hours\nAdds or subtracts the specified number of hours to/from a datetime value.\n\n\n±NNN minutes\nAdds or subtracts the specified number of minutes to/from a datetime value.\n\n\n±NNN seconds\nAdds or subtracts the specified number of seconds to/from a datetime value.\n\n\n±NNN months\nAdds or subtracts the specified number of months to/from a date or datetime value.\n\n\n±NNN years\nAdds or subtracts the specified number of years to/from a date or datetime value.\n\n\n±HH:MM\nAdds or subtracts the specified offset in hours and minutes to/from a datetime value.\n\n\n±HH:MM:SS\nAdds or subtracts the specified offset in hours, minutes, and seconds to/from a datetime value.\n\n\n±HH:MM:SS.SSS\nAdds or subtracts the specified offset in hours, minutes, seconds, and milliseconds to/from a datetime value.\n\n\n±YYYY-MM-DD\nAdds or subtracts the specified date to/from a date or datetime value.\n\n\n±YYYY-MM-DD HH:MM\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\n±YYYY-MM-DD HH:MM:SS.SSS\nAdds or subtracts the specified date and time to/from a datetime value.\n\n\nstart of month\nReturns the first day of the month for a given date or datetime value.\n\n\nstart of year\nReturns the first day of the year for a given date or datetime value.\n\n\nstart of day\nReturns the start of the day (midnight) for a given date or datetime value.\n\n\nweekday N\nReturns the date of the first weekday (Sunday as 0, Monday as 1, etc.) that occurs on or after the specified date or datetime value.\n\n\nunixepoch\nReturns the date and time as the number of seconds since 1970-01-01 00:00:00 UTC.\n\n\njulianday\nReturns the Julian day number of a given date or datetime value.\n\n\nauto\nAutomatically detects the format of a date or datetime string and converts it to a datetime value.\n\n\nlocaltime\nConverts a datetime value from UTC to the local timezone.\n\n\nutc\nConverts a datetime value from the local timezone to UTC.\n\n\nsubsec\nReturns the subsecond part of a datetime value.\n\n\nsubsecond\nReturns the subsecond part of a datetime value as a fractional second.\n\n\n\n\nEsempi\n\nTrasformare la data ‘2024-04-11’ in un Julian day number:\n\nSELECT julianday('2024-04-11') julian_day\n\nOutput:\njulian_day\n----------\n2460411.5\n\nTrasformare un orario preciso (‘2024-04-11 12:30:45’) in un Julian day number:\n\nSELECT julianday('2024-04-11 12:30:45') julian_day;\n\nOutput:\njulian_day\n-----------------\n2460412.021354167\n\nTrasformare una data in un Julian day number usando un modificatore. Usando ‘start of day’ la funzione ignora l’orario del giorno e usa solo la data:\n\nSELECT julianday('2024-04-11 12:30:45', 'start of day') julian_day;\n\nOutput:\njulian_day\n----------\n2460411.5\n\nCalcolare il numero di giorni tra due date:\n\nSELECT julianday('2024-02-25') - julianday('2024-03-01') day_count;\n\nOutput:\nday_count\n---------\n-5.0\nNota: julianday() tiene in considerazione anche il fatto che il 2024 è bisestile e che Febbraio ha 29 giorni.",
+    "crumbs": [
+      "Secondo Periodo",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Database</span>"
     ]
   },
   {
@@ -208,110 +252,110 @@
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html",
-    "title": "3  Analisi di un URL",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
     "section": "",
-    "text": "3.1 Anatomia dell’URL\nConsideriamo il seguente URL di Amazon:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nÈ interessante analizzarlo anche dal punto di vista strettamente informatico, perché Amazon utilizza una combinazione di parametri nel percorso (path) e parametri nella query string.",
+    "text": "4.1 Anatomia dell’URL\nConsideriamo il seguente URL di Amazon:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nÈ interessante analizzarlo anche dal punto di vista strettamente informatico, perché Amazon utilizza una combinazione di parametri nel percorso (path) e parametri nella query string.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#anatomia-dellurl",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#anatomia-dellurl",
-    "title": "3  Analisi di un URL",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
     "section": "",
-    "text": "Figura 3.1: Componenti dell’URL di Amazon.",
+    "text": "Figura 4.1: Componenti dell’URL di Amazon.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#analisi-dettagliata-delle-componenti",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#analisi-dettagliata-delle-componenti",
-    "title": "3  Analisi di un URL",
-    "section": "3.2 Analisi dettagliata delle componenti",
-    "text": "3.2 Analisi dettagliata delle componenti\n\n\n\nTabella 3.1: Componenti dell’URL e relativo significato.\n\n\n\n\n\n\n\n\n\nComponente\nSignificato\n\n\n\n\nhttps\nSchema di comunicazione HTTP protetto mediante TLS.\n\n\n://\nSeparatore tra lo schema e l’autorità.\n\n\nwww\nSottodominio.\n\n\namazon\nDominio di secondo livello.\n\n\n.it\nDominio di primo livello nazionale (ccTLD).\n\n\n/gp/product/\nPercorso applicativo utilizzato da Amazon per accedere alla scheda di un prodotto.\n\n\nB08N9X5S31\nASIN (Amazon Standard Identification Number), identificativo alfanumerico del prodotto, composto da 10 caratteri.\n\n\n/ref=ox_sc_act_title_2\nCodice di tracciamento della navigazione interna.\n\n\n?\nDelimitatore di inizio della query string.\n\n\nsmid=A11IL2PNWYJU7H\nIdentificativo del venditore associato all’offerta.\n\n\n&\nSeparatore dei parametri della query string.\n\n\nth=1\nFlag applicativo interno, apparentemente legato alla gestione delle varianti del prodotto.\n\n\n\n\n\n\nNon sono presenti una porta esplicita (viene utilizzata quella predefinita di HTTPS, ossia la 443) né un frammento di navigazione (introdotto normalmente dal carattere #).",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.2 Analisi dettagliata delle componenti",
+    "text": "4.2 Analisi dettagliata delle componenti\n\n\n\nTabella 4.1: Componenti dell’URL e relativo significato.\n\n\n\n\n\n\n\n\n\nComponente\nSignificato\n\n\n\n\nhttps\nSchema di comunicazione HTTP protetto mediante TLS.\n\n\n://\nSeparatore tra lo schema e l’autorità.\n\n\nwww\nSottodominio.\n\n\namazon\nDominio di secondo livello.\n\n\n.it\nDominio di primo livello nazionale (ccTLD).\n\n\n/gp/product/\nPercorso applicativo utilizzato da Amazon per accedere alla scheda di un prodotto.\n\n\nB08N9X5S31\nASIN (Amazon Standard Identification Number), identificativo alfanumerico del prodotto, composto da 10 caratteri.\n\n\n/ref=ox_sc_act_title_2\nCodice di tracciamento della navigazione interna.\n\n\n?\nDelimitatore di inizio della query string.\n\n\nsmid=A11IL2PNWYJU7H\nIdentificativo del venditore associato all’offerta.\n\n\n&\nSeparatore dei parametri della query string.\n\n\nth=1\nFlag applicativo interno, apparentemente legato alla gestione delle varianti del prodotto.\n\n\n\n\n\n\nNon sono presenti una porta esplicita (viene utilizzata quella predefinita di HTTPS, ossia la 443) né un frammento di navigazione (introdotto normalmente dal carattere #).",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#decodifica-di-refox_sc_act_title_2",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#decodifica-di-refox_sc_act_title_2",
-    "title": "3  Analisi di un URL",
-    "section": "3.3 Decodifica di ref=ox_sc_act_title_2",
-    "text": "3.3 Decodifica di ref=ox_sc_act_title_2\nAmazon utilizza i cosiddetti referral tag, o ref tag, per classificare la provenienza del traffico e analizzare i percorsi di navigazione degli utenti all’interno del sito.\nIl codice in questione può essere scomposto come illustrato nella Figura 3.2.\n\n\n\n\n\n\nFigura 3.2: Possibile decodifica del referral tag.\n\n\n\nPertanto, il significato complessivo più probabile è:\n“l’utente ha raggiunto la scheda del prodotto cliccando sul titolo di un articolo presente nella sezione attiva del carrello, associato all’indice 2.”\n\n\n\n\n\n\nNotaLimiti dell’interpretazione\n\n\n\nPreciso che non ho trovato una documentazione ufficiale di Amazon che descriva la codifica di ciascuna sottostringa. La decodifica è quindi deduttiva, sebbene coerente con altri riferimenti effettivamente utilizzati da Amazon.\n\n\nPer esempio:\n\n\n\nTabella 3.2: Esempi di codici di tracciamento e loro interpretazione.\n\n\n\n\n\n\n\n\n\nCodice\nProbabile significato\n\n\n\n\nox_sc_act_title_2\nClic sul titolo di un prodotto nel carrello attivo.\n\n\nox_sc_saved_title_9\nClic sul titolo di un prodotto salvato per dopo.\n\n\nox_sc_saved_image_5\nClic sull’immagine di un prodotto salvato per dopo.\n\n\nsr_1_3\nRiferimento a un risultato della ricerca.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.3 Decodifica di ref=ox_sc_act_title_2",
+    "text": "4.3 Decodifica di ref=ox_sc_act_title_2\nAmazon utilizza i cosiddetti referral tag, o ref tag, per classificare la provenienza del traffico e analizzare i percorsi di navigazione degli utenti all’interno del sito.\nIl codice in questione può essere scomposto come illustrato nella Figura 4.2.\n\n\n\n\n\n\nFigura 4.2: Possibile decodifica del referral tag.\n\n\n\nPertanto, il significato complessivo più probabile è:\n“l’utente ha raggiunto la scheda del prodotto cliccando sul titolo di un articolo presente nella sezione attiva del carrello, associato all’indice 2.”\n\n\n\n\n\n\nNotaLimiti dell’interpretazione\n\n\n\nPreciso che non ho trovato una documentazione ufficiale di Amazon che descriva la codifica di ciascuna sottostringa. La decodifica è quindi deduttiva, sebbene coerente con altri riferimenti effettivamente utilizzati da Amazon.\n\n\nPer esempio:\n\n\n\nTabella 4.2: Esempi di codici di tracciamento e loro interpretazione.\n\n\n\n\n\n\n\n\n\nCodice\nProbabile significato\n\n\n\n\nox_sc_act_title_2\nClic sul titolo di un prodotto nel carrello attivo.\n\n\nox_sc_saved_title_9\nClic sul titolo di un prodotto salvato per dopo.\n\n\nox_sc_saved_image_5\nClic sull’immagine di un prodotto salvato per dopo.\n\n\nsr_1_3\nRiferimento a un risultato della ricerca.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#una-particolarità-sintattica-interessante",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#una-particolarità-sintattica-interessante",
-    "title": "3  Analisi di un URL",
-    "section": "3.4 Una particolarità sintattica interessante",
-    "text": "3.4 Una particolarità sintattica interessante\nBenché ref=ox_sc_act_title_2 abbia la forma di una coppia chiave-valore, formalmente non è un parametro della query string. Fa parte del path. Possiamo verificarlo molto semplicemente utilizzando JavaScript, attraverso la classe nativa URL:\nconst url = new URL(\n    \"https://www.amazon.it/gp/product/B08N9X5S31/\" +\n    \"ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\"\n);\n\nconsole.log(url.protocol);\nconsole.log(url.hostname);\nconsole.log(url.pathname);\nconsole.log(url.search);\nconsole.log(url.searchParams.get(\"ref\"));\nconsole.log(url.searchParams.get(\"smid\"));\nRisultato:\nhttps:\nwww.amazon.it\n/gp/product/B08N9X5S31/ref=ox_sc_act_title_2\n?smid=A11IL2PNWYJU7H&th=1\nnull\nA11IL2PNWYJU7H\nCome puoi vedere, searchParams.get(\"ref\") restituisce null.\nÈ una precisa scelta architetturale dell’applicazione web di Amazon, non una caratteristica del protocollo HTTP.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.4 Una particolarità sintattica interessante",
+    "text": "4.4 Una particolarità sintattica interessante\nBenché ref=ox_sc_act_title_2 abbia la forma di una coppia chiave-valore, formalmente non è un parametro della query string. Fa parte del path. Possiamo verificarlo molto semplicemente utilizzando JavaScript, attraverso la classe nativa URL:\nconst url = new URL(\n    \"https://www.amazon.it/gp/product/B08N9X5S31/\" +\n    \"ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\"\n);\n\nconsole.log(url.protocol);\nconsole.log(url.hostname);\nconsole.log(url.pathname);\nconsole.log(url.search);\nconsole.log(url.searchParams.get(\"ref\"));\nconsole.log(url.searchParams.get(\"smid\"));\nRisultato:\nhttps:\nwww.amazon.it\n/gp/product/B08N9X5S31/ref=ox_sc_act_title_2\n?smid=A11IL2PNWYJU7H&th=1\nnull\nA11IL2PNWYJU7H\nCome puoi vedere, searchParams.get(\"ref\") restituisce null.\nÈ una precisa scelta architetturale dell’applicazione web di Amazon, non una caratteristica del protocollo HTTP.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-smid",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-smid",
-    "title": "3  Analisi di un URL",
-    "section": "3.5 Il parametro smid",
-    "text": "3.5 Il parametro smid\nsmid=A11IL2PNWYJU7H\nIdentifica il venditore (merchant) associato al prodotto.\nRicordiamo che uno stesso ASIN può essere associato a offerte commerciali di venditori differenti. Il parametro smid permette ad Amazon di contestualizzare la richiesta rispetto a uno specifico venditore.\nRimuovendolo potresti quindi visualizzare lo stesso prodotto, ma con condizioni commerciali differenti: prezzo, venditore, disponibilità e spedizione.\nNon lo considererei un puro parametro di tracciamento.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.5 Il parametro smid",
+    "text": "4.5 Il parametro smid\nsmid=A11IL2PNWYJU7H\nIdentifica il venditore (merchant) associato al prodotto.\nRicordiamo che uno stesso ASIN può essere associato a offerte commerciali di venditori differenti. Il parametro smid permette ad Amazon di contestualizzare la richiesta rispetto a uno specifico venditore.\nRimuovendolo potresti quindi visualizzare lo stesso prodotto, ma con condizioni commerciali differenti: prezzo, venditore, disponibilità e spedizione.\nNon lo considererei un puro parametro di tracciamento.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-th1",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#il-parametro-th1",
-    "title": "3  Analisi di un URL",
-    "section": "3.6 Il parametro th=1",
-    "text": "3.6 Il parametro th=1\nth=1\nÈ un parametro frequentemente presente negli URL delle schede prodotto Amazon, associato alla gestione delle varianti del prodotto, per esempio colore, taglia o configurazione.\nNon ho però trovato una specifica ufficiale che consenta di stabilire con certezza il significato esatto del nome th e del relativo valore 1.\nGeneralmente è possibile rimuoverlo senza compromettere l’accesso alla scheda del prodotto.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.6 Il parametro th=1",
+    "text": "4.6 Il parametro th=1\nth=1\nÈ un parametro frequentemente presente negli URL delle schede prodotto Amazon, associato alla gestione delle varianti del prodotto, per esempio colore, taglia o configurazione.\nNon ho però trovato una specifica ufficiale che consenta di stabilire con certezza il significato esatto del nome th e del relativo valore 1.\nGeneralmente è possibile rimuoverlo senza compromettere l’accesso alla scheda del prodotto.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#quanto-è-invasivo-questo-tracciamento",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#quanto-è-invasivo-questo-tracciamento",
-    "title": "3  Analisi di un URL",
-    "section": "3.7 Quanto è invasivo questo tracciamento?",
-    "text": "3.7 Quanto è invasivo questo tracciamento?\nIl riferimento ref=ox_sc_act_title_2, preso isolatamente:\n\nnon identifica univocamente l’utente;\nnon contiene un identificativo di sessione;\nnon contiene un identificativo del carrello;\nnon costituisce un codice di affiliazione commerciale;\nidentifica principalmente il contesto di provenienza della navigazione.\n\nNaturalmente Amazon può correlare questa informazione con altri dati trasmessi dal client (come i cookie di sessione e lo user agent), con informazioni ricavate dalla connessione di rete (come l’indirizzo IP) e con dati elaborati o registrati dal server (come l’identità dell’utente autenticato e il timestamp di ricezione della richiesta).\n\n\n\n\n\n\nFigura 3.3: Dati trasmessi dal client e dati ricavati o registrati dal server.\n\n\n\nLa rimozione del riferimento elimina quindi una specifica informazione di tracciamento, ma non impedisce il tracciamento complessivo della navigazione.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.7 Quanto è invasivo questo tracciamento?",
+    "text": "4.7 Quanto è invasivo questo tracciamento?\nIl riferimento ref=ox_sc_act_title_2, preso isolatamente:\n\nnon identifica univocamente l’utente;\nnon contiene un identificativo di sessione;\nnon contiene un identificativo del carrello;\nnon costituisce un codice di affiliazione commerciale;\nidentifica principalmente il contesto di provenienza della navigazione.\n\nNaturalmente Amazon può correlare questa informazione con altri dati trasmessi dal client (come i cookie di sessione e lo user agent), con informazioni ricavate dalla connessione di rete (come l’indirizzo IP) e con dati elaborati o registrati dal server (come l’identità dell’utente autenticato e il timestamp di ricezione della richiesta).\n\n\n\n\n\n\nFigura 4.3: Dati trasmessi dal client e dati ricavati o registrati dal server.\n\n\n\nLa rimozione del riferimento elimina quindi una specifica informazione di tracciamento, ma non impedisce il tracciamento complessivo della navigazione.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "capitoli/III-terzo-periodo/01-analisi-url.html#ripulire-lurl",
     "href": "capitoli/III-terzo-periodo/01-analisi-url.html#ripulire-lurl",
-    "title": "3  Analisi di un URL",
-    "section": "3.8 Ripulire l’URL",
-    "text": "3.8 Ripulire l’URL\nURL originale:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nURL senza riferimento di tracciamento e flag th:\nhttps://www.amazon.it/gp/product/B08N9X5S31?smid=A11IL2PNWYJU7H\nURL minimale:\nhttps://www.amazon.it/dp/B08N9X5S31\nLa forma /dp/ASIN è la forma breve standard utilizzata per indirizzare direttamente una scheda prodotto Amazon. È quella che consiglio di utilizzare abitualmente quando si condividono collegamenti a prodotti.\nIn definitiva, questo URL costituisce un ottimo esempio di come un’applicazione web possa utilizzare l’indirizzo di una risorsa non soltanto per identificare la risorsa stessa, ma anche per trasmettere metadati commerciali, informazioni sullo stato applicativo e dati di telemetria relativi al comportamento dell’utente.",
+    "title": "4  Analisi di un URL (capitolo di esempio)",
+    "section": "4.8 Ripulire l’URL",
+    "text": "4.8 Ripulire l’URL\nURL originale:\nhttps://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&th=1\nURL senza riferimento di tracciamento e flag th:\nhttps://www.amazon.it/gp/product/B08N9X5S31?smid=A11IL2PNWYJU7H\nURL minimale:\nhttps://www.amazon.it/dp/B08N9X5S31\nLa forma /dp/ASIN è la forma breve standard utilizzata per indirizzare direttamente una scheda prodotto Amazon. È quella che consiglio di utilizzare abitualmente quando si condividono collegamenti a prodotti.\nIn definitiva, questo URL costituisce un ottimo esempio di come un’applicazione web possa utilizzare l’indirizzo di una risorsa non soltanto per identificare la risorsa stessa, ma anche per trasmettere metadati commerciali, informazioni sullo stato applicativo e dati di telemetria relativi al comportamento dell’utente.",
     "crumbs": [
       "Terzo Periodo",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Analisi di un URL</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Analisi di un URL (capitolo di esempio)</span>"
     ]
   },
   {
     "objectID": "summary.html",
     "href": "summary.html",
-    "title": "4  Summary",
+    "title": "5  Summary",
     "section": "",
     "text": "In summary, this book has no content whatsoever.",
     "crumbs": [
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Summary</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Summary</span>"
     ]
   },
   {

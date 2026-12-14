@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>2&nbsp; Linguaggio SQL – Informatica</title>
+<title>3&nbsp; Database – Informatica</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -72,7 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
 <link href="../../capitoli/III-terzo-periodo/index.html" rel="next">
-<link href="../../capitoli/II-secondo-periodo/index.html" rel="prev">
+<link href="../../capitoli/II-secondo-periodo/Programmazione.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -124,7 +124,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/index.html">Secondo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/Linguaggio-SQL.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Linguaggio SQL</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/index.html">Secondo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/Database.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
@@ -176,8 +176,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../capitoli/II-secondo-periodo/Linguaggio-SQL.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Linguaggio SQL</span></span></a>
+  <a href="../../capitoli/II-secondo-periodo/Programmazione.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Programmazione</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../capitoli/II-secondo-periodo/Database.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></span></a>
   </div>
 </li>
       </ul>
@@ -194,7 +200,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../capitoli/III-terzo-periodo/01-analisi-url.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Analisi di un URL</span></span></a>
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span></a>
   </div>
 </li>
       </ul>
@@ -202,7 +208,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../summary.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -221,14 +227,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Indice</h2>
    
   <ul>
-  <li><a href="#introduzione" id="toc-introduzione" class="nav-link active" data-scroll-target="#introduzione"><span class="header-section-number">2.1</span> Introduzione</a></li>
-  <li><a href="#dbms-e-strumenti" id="toc-dbms-e-strumenti" class="nav-link" data-scroll-target="#dbms-e-strumenti"><span class="header-section-number">2.2</span> DBMS e strumenti</a></li>
-  <li><a href="#comandi-ddl" id="toc-comandi-ddl" class="nav-link" data-scroll-target="#comandi-ddl"><span class="header-section-number">2.3</span> Comandi DDL</a></li>
-  <li><a href="#comandi-dml" id="toc-comandi-dml" class="nav-link" data-scroll-target="#comandi-dml"><span class="header-section-number">2.4</span> Comandi DML</a></li>
-  <li><a href="#funzioni-sqlite-aggiuntive" id="toc-funzioni-sqlite-aggiuntive" class="nav-link" data-scroll-target="#funzioni-sqlite-aggiuntive"><span class="header-section-number">2.5</span> Funzioni SQLite aggiuntive</a></li>
-  <li><a href="#funzioni-sqlite-aggiuntive-1" id="toc-funzioni-sqlite-aggiuntive-1" class="nav-link" data-scroll-target="#funzioni-sqlite-aggiuntive-1"><span class="header-section-number">2.6</span> Funzioni SQLite aggiuntive</a>
+  <li><a href="#introduzione" id="toc-introduzione" class="nav-link active" data-scroll-target="#introduzione"><span class="header-section-number">3.1</span> Introduzione</a></li>
+  <li><a href="#dbms-e-strumenti" id="toc-dbms-e-strumenti" class="nav-link" data-scroll-target="#dbms-e-strumenti"><span class="header-section-number">3.2</span> DBMS e strumenti</a></li>
+  <li><a href="#linguaggio-sql" id="toc-linguaggio-sql" class="nav-link" data-scroll-target="#linguaggio-sql"><span class="header-section-number">3.3</span> Linguaggio SQL</a>
   <ul class="collapse">
-  <li><a href="#strftime" id="toc-strftime" class="nav-link" data-scroll-target="#strftime"><span class="header-section-number">2.6.1</span> strftime()</a></li>
+  <li><a href="#comandi-ddl" id="toc-comandi-ddl" class="nav-link" data-scroll-target="#comandi-ddl"><span class="header-section-number">3.3.1</span> Comandi DDL</a></li>
+  <li><a href="#comandi-dml" id="toc-comandi-dml" class="nav-link" data-scroll-target="#comandi-dml"><span class="header-section-number">3.3.2</span> Comandi DML</a></li>
+  </ul></li>
+  <li><a href="#funzioni-sqlite-aggiuntive" id="toc-funzioni-sqlite-aggiuntive" class="nav-link" data-scroll-target="#funzioni-sqlite-aggiuntive"><span class="header-section-number">3.4</span> Funzioni SQLite aggiuntive</a>
+  <ul class="collapse">
+  <li><a href="#strftime" id="toc-strftime" class="nav-link" data-scroll-target="#strftime"><span class="header-section-number">3.4.1</span> strftime()</a></li>
+  <li><a href="#julianday" id="toc-julianday" class="nav-link" data-scroll-target="#julianday"><span class="header-section-number">3.4.2</span> julianday()</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -236,9 +245,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/index.html">Secondo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/Linguaggio-SQL.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Linguaggio SQL</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/index.html">Secondo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/II-secondo-periodo/Database.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Linguaggio SQL</span></h1>
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></h1>
 </div>
 
 
@@ -255,29 +264,28 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="introduzione" class="level2" data-number="2.1">
-<h2 data-number="2.1" class="anchored" data-anchor-id="introduzione"><span class="header-section-number">2.1</span> Introduzione</h2>
+<section id="introduzione" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="introduzione"><span class="header-section-number">3.1</span> Introduzione</h2>
 <p>Lo studio del liguaggio SQL (Structured Query Language) è fondamentale per la gestione dei database relazionali. In questo capitolo, esploreremo le basi del linguaggio SQL, comprese le operazioni di creazione, lettura, aggiornamento e cancellazione dei dati (CRUD), nonché le query più comuni utilizzate per interrogare i database.</p>
 </section>
-<section id="dbms-e-strumenti" class="level2" data-number="2.2">
-<h2 data-number="2.2" class="anchored" data-anchor-id="dbms-e-strumenti"><span class="header-section-number">2.2</span> DBMS e strumenti</h2>
+<section id="dbms-e-strumenti" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="dbms-e-strumenti"><span class="header-section-number">3.2</span> DBMS e strumenti</h2>
 <p>Tutti i comandi che verranno presentati ed analizzati in questo capitolo si basano sul DBMS <code>SQLite</code>. La maggior parte di essi, tuttavia, sono standard e funzionano anche con altri sistemi di gestione di database relazionali come <code>MySQL</code>, <code>PostgreSQL</code>, <code>Oracle</code>, <code>SQL Server</code>, ecc.</p>
 </section>
-<section id="comandi-ddl" class="level2" data-number="2.3">
-<h2 data-number="2.3" class="anchored" data-anchor-id="comandi-ddl"><span class="header-section-number">2.3</span> Comandi DDL</h2>
+<section id="linguaggio-sql" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="linguaggio-sql"><span class="header-section-number">3.3</span> Linguaggio SQL</h2>
+<section id="comandi-ddl" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="comandi-ddl"><span class="header-section-number">3.3.1</span> Comandi DDL</h3>
 </section>
-<section id="comandi-dml" class="level2" data-number="2.4">
-<h2 data-number="2.4" class="anchored" data-anchor-id="comandi-dml"><span class="header-section-number">2.4</span> Comandi DML</h2>
+<section id="comandi-dml" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="comandi-dml"><span class="header-section-number">3.3.2</span> Comandi DML</h3>
 </section>
-<section id="funzioni-sqlite-aggiuntive" class="level2" data-number="2.5">
-<h2 data-number="2.5" class="anchored" data-anchor-id="funzioni-sqlite-aggiuntive"><span class="header-section-number">2.5</span> Funzioni SQLite aggiuntive</h2>
+</section>
+<section id="funzioni-sqlite-aggiuntive" class="level2" data-number="3.4">
+<h2 data-number="3.4" class="anchored" data-anchor-id="funzioni-sqlite-aggiuntive"><span class="header-section-number">3.4</span> Funzioni SQLite aggiuntive</h2>
 <p>Vediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.</p>
-</section>
-<section id="funzioni-sqlite-aggiuntive-1" class="level2" data-number="2.6">
-<h2 data-number="2.6" class="anchored" data-anchor-id="funzioni-sqlite-aggiuntive-1"><span class="header-section-number">2.6</span> Funzioni SQLite aggiuntive</h2>
-<p>Vediamo alcune funzioni aggiuntive che SQLite mette a disposizione per la gestione dei dati. Queste funzioni possono essere utilizzate nelle query SQL per manipolare e trasformare i dati in modi specifici.</p>
-<section id="strftime" class="level3" data-number="2.6.1">
-<h3 data-number="2.6.1" class="anchored" data-anchor-id="strftime"><span class="header-section-number">2.6.1</span> strftime()</h3>
+<section id="strftime" class="level3" data-number="3.4.1">
+<h3 data-number="3.4.1" class="anchored" data-anchor-id="strftime"><span class="header-section-number">3.4.1</span> strftime()</h3>
 <p>La funzione <code>strftime()</code> si usa per formattare un <em>orario</em>, una <em>data</em> o un valore <em>datetime</em> in base ad uno specifico formato. Ci permette ad esempio l’estrazione di parti specifiche di una data (anno, mese, giorno, etc.).</p>
 <p>Sintassi della chiamata:</p>
 <pre class="text"><code>strftime( format_string , time_string [, modifier , … ] )</code></pre>
@@ -529,8 +537,172 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
+</section>
+</section>
+<section id="julianday" class="level3" data-number="3.4.2">
+<h3 data-number="3.4.2" class="anchored" data-anchor-id="julianday"><span class="header-section-number">3.4.2</span> julianday()</h3>
+<p>Funzione che permette di convertire date e orari in <code>Julian-day numbers</code>.</p>
+<section id="introduzione-1" class="level4">
+<h4 class="anchored" data-anchor-id="introduzione-1">Introduzione</h4>
+<p>Julian day è un conteggio ininterrotto di giorni a partire dall’inizio del Julian period, cominciato il giorno 1 gennaio del 4713 a.C..</p>
+<p>Questi numeri sono molto comodi perchè ci danno un modo uniforme per rappresentare le date, indipendentemente dai diversi tipi di calendari e dalla complessità degli anni bisestili.</p>
+<p>I Julian Day numbers, ad esempio, sono molto usati in astronomia e in ricerca storica in quanto sono un comodo riferimento per datare gli eventi o i fenomeni astronomici.</p>
+<p>In <code>SQLite</code> la funzione julianday() permette di trasformare date e orari in julian day numbers.</p>
+<p>Sintassi della chiamata:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">julianday</span>(date_string<span class="op">,</span> [modifier]<span class="op">,</span> [modifier]<span class="op">,</span> <span class="op">...</span>)</span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<p><code>date_string</code> è la data che voglio elaborare, <code>modifier</code> è un argomento opzionale per customizzare il comportamento della funzione.</p>
+<p><code>julianday()</code> restituisce un numero con la virgola che rappresenta quanti giorni e frazione di giorno sono trascorsi dalle ore 00:00:00 del 24 Novembre 4714 AC (ora di Greenwich).</p>
+</section>
+<section id="modificatori-1" class="level4">
+<h4 class="anchored" data-anchor-id="modificatori-1">Modificatori</h4>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Modifier</th>
+<th style="text-align: left;">Descrizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">±NNN days</td>
+<td style="text-align: left;">Adds or subtracts the specified number of days to/from a date or datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±NNN hours</td>
+<td style="text-align: left;">Adds or subtracts the specified number of hours to/from a datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±NNN minutes</td>
+<td style="text-align: left;">Adds or subtracts the specified number of minutes to/from a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±NNN seconds</td>
+<td style="text-align: left;">Adds or subtracts the specified number of seconds to/from a datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±NNN months</td>
+<td style="text-align: left;">Adds or subtracts the specified number of months to/from a date or datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±NNN years</td>
+<td style="text-align: left;">Adds or subtracts the specified number of years to/from a date or datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±HH:MM</td>
+<td style="text-align: left;">Adds or subtracts the specified offset in hours and minutes to/from a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±HH:MM:SS</td>
+<td style="text-align: left;">Adds or subtracts the specified offset in hours, minutes, and seconds to/from a datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±HH:MM:SS.SSS</td>
+<td style="text-align: left;">Adds or subtracts the specified offset in hours, minutes, seconds, and milliseconds to/from a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±YYYY-MM-DD</td>
+<td style="text-align: left;">Adds or subtracts the specified date to/from a date or datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±YYYY-MM-DD HH:MM</td>
+<td style="text-align: left;">Adds or subtracts the specified date and time to/from a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">±YYYY-MM-DD HH:MM:SS</td>
+<td style="text-align: left;">Adds or subtracts the specified date and time to/from a datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">±YYYY-MM-DD HH:MM:SS.SSS</td>
+<td style="text-align: left;">Adds or subtracts the specified date and time to/from a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">start of month</td>
+<td style="text-align: left;">Returns the first day of the month for a given date or datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">start of year</td>
+<td style="text-align: left;">Returns the first day of the year for a given date or datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">start of day</td>
+<td style="text-align: left;">Returns the start of the day (midnight) for a given date or datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">weekday N</td>
+<td style="text-align: left;">Returns the date of the first weekday (Sunday as 0, Monday as 1, etc.) that occurs on or after the specified date or datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">unixepoch</td>
+<td style="text-align: left;">Returns the date and time as the number of seconds since 1970-01-01 00:00:00 UTC.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">julianday</td>
+<td style="text-align: left;">Returns the Julian day number of a given date or datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">auto</td>
+<td style="text-align: left;">Automatically detects the format of a date or datetime string and converts it to a datetime value.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">localtime</td>
+<td style="text-align: left;">Converts a datetime value from UTC to the local timezone.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">utc</td>
+<td style="text-align: left;">Converts a datetime value from the local timezone to UTC.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">subsec</td>
+<td style="text-align: left;">Returns the subsecond part of a datetime value.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">subsecond</td>
+<td style="text-align: left;">Returns the subsecond part of a datetime value as a fractional second.</td>
+</tr>
+</tbody>
+</table>
+<section id="esempi-1" class="level5">
+<h5 class="anchored" data-anchor-id="esempi-1">Esempi</h5>
+<ol type="1">
+<li>Trasformare la data ‘2024-04-11’ in un Julian day number:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>SELECT <span class="fu">julianday</span>(<span class="st">'2024-04-11'</span>) julian_day</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>Output<span class="op">:</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>julian_day</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="op">----------</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="fl">2460411.5</span></span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<ol start="2" type="1">
+<li>Trasformare un orario preciso (‘2024-04-11 12:30:45’) in un Julian day number:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>SELECT <span class="fu">julianday</span>(<span class="st">'2024-04-11 12:30:45'</span>) julian_day<span class="op">;</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>Output<span class="op">:</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>julian_day</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="op">-----------------</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a><span class="fl">2460412.021354167</span></span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<ol start="3" type="1">
+<li>Trasformare una data in un Julian day number usando un modificatore. Usando ‘start of day’ la funzione ignora l’orario del giorno e usa solo la data:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>SELECT <span class="fu">julianday</span>(<span class="st">'2024-04-11 12:30:45'</span><span class="op">,</span> <span class="st">'start of day'</span>) julian_day<span class="op">;</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>Output<span class="op">:</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>julian_day</span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="op">----------</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="fl">2460411.5</span></span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<ol start="4" type="1">
+<li>Calcolare il numero di giorni tra due date:</li>
+</ol>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>SELECT <span class="fu">julianday</span>(<span class="st">'2024-02-25'</span>) <span class="op">-</span> <span class="fu">julianday</span>(<span class="st">'2024-03-01'</span>) day_count<span class="op">;</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>Output<span class="op">:</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>day_count</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a><span class="op">---------</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a><span class="op">-</span><span class="fl">5.0</span></span></code></pre></div><button title="Copia negli appunti" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Nota: julianday() tiene in considerazione anche il fatto che il 2024 è bisestile e che Febbraio ha 29 giorni.</p>
 
 
+</section>
 </section>
 </section>
 </section>
@@ -1060,8 +1232,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </script>
 <nav class="page-navigation" aria-label="Pagina">
   <div class="nav-page nav-page-previous">
-      <a href="../../capitoli/II-secondo-periodo/index.html" class="pagination-link" aria-label="Secondo Periodo">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Secondo Periodo</span>
+      <a href="../../capitoli/II-secondo-periodo/Programmazione.html" class="pagination-link" aria-label="Programmazione">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Programmazione</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
