@@ -949,20 +949,7 @@ body.quarto-dark .er-min3-demo,
 
 </script>
 
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Nota
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Nota: la partecipazione è obbligatoria su entrambi i lati, pertanto entrambi i collegamenti sono rappresentati con una doppia linea.</p>
-</div>
-</div>
-<p>Nella <a href="#fig-er-associazione-opt" class="quarto-xref">figura&nbsp;<span>4.9</span></a> è mostrata l’associazione opzionale Possiede tra l’entità <em>Persona</em> e l’entità <em>Auto</em>, in cui si prevede che una persona possa non possedere un’auto, ma che un’auto debba avere obbligatoriamente un proprietario.</p>
+<p>Nella <a href="#fig-er-associazione-opt" class="quarto-xref">figura&nbsp;<span>4.7</span></a> è mostrata l’associazione opzionale Possiede tra l’entità <em>Persona</em> e l’entità <em>Auto</em>, in cui si prevede che una persona possa non possedere un’auto, ma che un’auto debba avere obbligatoriamente un proprietario.</p>
 <div id="fig-er-associazione-opt" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-er-associazione-opt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -983,18 +970,18 @@ Nota
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Se la cardinalità minima di un’associazione non viene rappresentata si sottintende che è uguale a uno, come mostrato nella <a href="#fig-er-associazione-opt" class="quarto-xref">figura&nbsp;<span>4.9</span></a>, dove <em>Persona</em> partecipa all’associazione con cardinalità (1,1) e <em>Auto</em> con cardinalità (0,N).</p>
+<p>Se la cardinalità minima di un’associazione non viene rappresentata si sottintende che è uguale a uno, come mostrato nella <a href="#fig-er-associazione-opt" class="quarto-xref">figura&nbsp;<span>4.7</span></a>, dove <em>Persona</em> partecipa all’associazione con cardinalità (1,1) e <em>Auto</em> con cardinalità (0,N).</p>
 </div>
 </div>
 <section id="metodo-per-calcolare-la-cardinalità" class="level3" data-number="4.6.1">
 <h3 data-number="4.6.1" class="anchored" data-anchor-id="metodo-per-calcolare-la-cardinalità"><span class="header-section-number">4.6.1</span> Metodo per calcolare la cardinalità</h3>
 <p>Supponiamo di dover calcolare la cardinalità di questa associazione:</p>
-<div id="fig-er-associazione-opt" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-er-calcolo-cardinalita" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-er-associazione-opt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="fig-er-calcolo-cardinalita-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="sub-chapters/associazioni-er/figure/calcolo-cardinalita.png" class="img-fluid figure-img" style="width:70.0%">
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-er-associazione-opt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-er-calcolo-cardinalita-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figura&nbsp;4.8: Calcolo della cardinalità di un’associazione.
 </figcaption>
 </figure>
@@ -1003,14 +990,10 @@ Figura&nbsp;4.8: Calcolo della cardinalità di un’associazione.
 <li>Lato <em>Calciatore</em>, mi devo chiedere: “data un’occorrenza qualsiasi dell’altra entità (lampadina che si accende su <em>Squadra</em>), con quante occorrenze partecipa (minimo e massimo) l’entità <em>Calciatore</em> all’associazione?” -&gt; <strong>Risultato: (11,N)</strong></li>
 <li>Lato <em>Squadra</em>: “data un’occorrenza qualsiasi dell’altra entità (lampadina che si accende su <em>Calciatore</em>), con quante occorrenze partecipa (minimo e massimo) l’entità <em>Squadra</em> all’associazione?” -&gt; <strong>Risultato: 1</strong>.</li>
 </ul>
-<div id="fig-er-associazione-opt" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-er-associazione-opt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="sub-chapters/associazioni-er/figure/calcolo-cardinalita-B.png" class="img-fluid figure-img" style="width:70.0%">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-er-associazione-opt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.9: Calcolo della cardinalità di un’associazione.
-</figcaption>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="sub-chapters/associazioni-er/figure/calcolo-cardinalita-B.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<figcaption>Calcolo della cardinalità di un’associazione.</figcaption>
 </figure>
 </div>
 </section>
@@ -1049,11 +1032,11 @@ Figura&nbsp;4.9: Calcolo della cardinalità di un’associazione.
 <img src="sub-chapters/identificazione-esterna/figure/er-entita-forte.png" class="img-fluid figure-img" style="width:68.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ie-entita-forte-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.10: L’entità forte Studente, identificata internamente dall’attributo Matricola.
+Figura&nbsp;4.9: L’entità forte Studente, identificata internamente dall’attributo Matricola.
 </figcaption>
 </figure>
 </div>
-<p>Nella notazione grafica adottata (<a href="#fig-ie-entita-forte" class="quarto-xref">figura&nbsp;<span>4.10</span></a>), l’entità forte è rappresentata mediante un rettangolo a contorno singolo; gli attributi mediante ellissi; l’attributo identificatore mediante una sottolineatura continua.</p>
+<p>Nella notazione grafica adottata (<a href="#fig-ie-entita-forte" class="quarto-xref">figura&nbsp;<span>4.9</span></a>), l’entità forte è rappresentata mediante un rettangolo a contorno singolo; gli attributi mediante ellissi; l’attributo identificatore mediante una sottolineatura continua.</p>
 <p>Il fatto che un’entità sia forte non significa che debba essere priva di relazioni con altre entità: significa soltanto che, per identificarne le occorrenze, non è necessario ricorrere a tali relazioni. Insomma: un’entità forte ha una propria chiave primaria e può essere identificata univocamente senza fare riferimento ad altre entità.</p>
 </section>
 <section id="entità-deboli" class="level3" data-number="4.7.2">
@@ -1091,11 +1074,11 @@ Figura&nbsp;4.10: L’entità forte Studente, identificata internamente dall’a
 <img src="sub-chapters/identificazione-esterna/figure/er-occorrenze-stanze.png" class="img-fluid figure-img" style="width:70.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ie-occorrenze-stanze-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.11: Rappresentazione di alcune occorrenze delle entità Edificio e Stanza. I numeri di stanza possono ripetersi in edifici diversi.
+Figura&nbsp;4.10: Rappresentazione di alcune occorrenze delle entità Edificio e Stanza. I numeri di stanza possono ripetersi in edifici diversi.
 </figcaption>
 </figure>
 </div>
-<p>Nella <a href="#fig-ie-occorrenze-stanze" class="quarto-xref">figura&nbsp;<span>4.11</span></a>, la stanza 101 dell’edificio A e la stanza 101 dell’edificio B <strong>sono due occorrenze distinte</strong>. Ciascuna è individuabile mediante la combinazione dell’edificio a cui appartiene e del proprio numero.</p>
+<p>Nella <a href="#fig-ie-occorrenze-stanze" class="quarto-xref">figura&nbsp;<span>4.10</span></a>, la stanza 101 dell’edificio A e la stanza 101 dell’edificio B <strong>sono due occorrenze distinte</strong>. Ciascuna è individuabile mediante la combinazione dell’edificio a cui appartiene e del proprio numero.</p>
 <p>Possiamo esprimere schematicamente l’identificatore esterno dell’entità <em>Stanza</em> come:</p>
 <blockquote class="blockquote">
 <p><strong>Edificio associato + NumeroStanza</strong></p>
@@ -1113,13 +1096,13 @@ Figura&nbsp;4.11: Rappresentazione di alcune occorrenze delle entità Edificio e
 <img src="sub-chapters/identificazione-esterna/figure/er-edificio-stanza.png" class="img-fluid figure-img" style="width:70.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ie-edificio-stanza-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.12: Schema E/R di Edificio e Stanza: Contiene è la relazione identificante e NumeroStanza è il discriminante locale.
+Figura&nbsp;4.11: Schema E/R di Edificio e Stanza: Contiene è la relazione identificante e NumeroStanza è il discriminante locale.
 </figcaption>
 </figure>
 </div>
 <section id="la-notazione-grafica" class="level4">
 <h4 class="anchored" data-anchor-id="la-notazione-grafica">La notazione grafica</h4>
-<p>Nella <a href="#fig-ie-edificio-stanza" class="quarto-xref">figura&nbsp;<span>4.12</span></a> utilizziamo la <strong>notazione di Chen</strong>, con cardinalità espresse nella forma <em>(min, max)</em>.</p>
+<p>Nella <a href="#fig-ie-edificio-stanza" class="quarto-xref">figura&nbsp;<span>4.11</span></a> utilizziamo la <strong>notazione di Chen</strong>, con cardinalità espresse nella forma <em>(min, max)</em>.</p>
 <div id="tbl-ie-simboli" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ie-simboli-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1197,7 +1180,7 @@ Tabella&nbsp;4.1: Simboli utilizzati nel capitolo.
 <section id="le-cardinalità-della-relazione-identificante" class="level4">
 <h4 class="anchored" data-anchor-id="le-cardinalità-della-relazione-identificante">Le cardinalità della relazione identificante</h4>
 <p>Le cardinalità indicate accanto a ciascuna entità specificano il numero minimo e massimo di partecipazioni alla relazione di una singola occorrenza di quell’entità.</p>
-<p>Nello schema della <a href="#fig-ie-edificio-stanza" class="quarto-xref">figura&nbsp;<span>4.12</span></a>:</p>
+<p>Nello schema della <a href="#fig-ie-edificio-stanza" class="quarto-xref">figura&nbsp;<span>4.11</span></a>:</p>
 <ul>
 <li><strong>Edificio — (0,N)</strong>: un edificio può contenere nessuna, una o molte stanze. Si assume che sia possibile censire un edificio prima di descriverne le stanze.</li>
 <li><strong>Stanza — (1,1)</strong>: ogni stanza deve appartenere a uno e un solo edificio.</li>
@@ -1224,11 +1207,11 @@ Tabella&nbsp;4.1: Simboli utilizzati nel capitolo.
 <img src="sub-chapters/identificazione-esterna/figure/er-utente-profilo.png" class="img-fluid figure-img" style="width:70.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ie-utente-profilo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.13: Identificazione esterna di Profilo attraverso Utente, senza discriminante locale.
+Figura&nbsp;4.12: Identificazione esterna di Profilo attraverso Utente, senza discriminante locale.
 </figcaption>
 </figure>
 </div>
-<p>Osserviamo le cardinalità della <a href="#fig-ie-utente-profilo" class="quarto-xref">figura&nbsp;<span>4.13</span></a>:</p>
+<p>Osserviamo le cardinalità della <a href="#fig-ie-utente-profilo" class="quarto-xref">figura&nbsp;<span>4.12</span></a>:</p>
 <ul>
 <li><strong>Utente — (0,1)</strong>: un utente può non disporre di un profilo oppure disporre di un unico profilo;</li>
 <li><strong>Profilo — (1,1)</strong>: ogni profilo è associato a uno e un solo utente.</li>
@@ -1322,11 +1305,11 @@ Tabella&nbsp;4.2: Confronto tra identificazione esterna con e senza discriminant
 <img src="sub-chapters/identificazione-esterna/figure/er-reparto-dipendente.png" class="img-fluid figure-img" style="width:70.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ie-reparto-dipendente-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.14: Relazione non identificante tra Reparto e Dipendente, con partecipazione obbligatoria del dipendente.
+Figura&nbsp;4.13: Relazione non identificante tra Reparto e Dipendente, con partecipazione obbligatoria del dipendente.
 </figcaption>
 </figure>
 </div>
-<p>Come si osserva nella <a href="#fig-ie-reparto-dipendente" class="quarto-xref">figura&nbsp;<span>4.14</span></a>, il dipendente deve essere associato a un reparto: la partecipazione alla relazione <em>Assegnazione</em> è totale e la cardinalità sul lato <em>Dipendente</em> è <em>(1,1)</em>.</p>
+<p>Come si osserva nella <a href="#fig-ie-reparto-dipendente" class="quarto-xref">figura&nbsp;<span>4.13</span></a>, il dipendente deve essere associato a un reparto: la partecipazione alla relazione <em>Assegnazione</em> è totale e la cardinalità sul lato <em>Dipendente</em> è <em>(1,1)</em>.</p>
 <p>Tuttavia, la matricola permette di individuare il dipendente indipendentemente dal reparto a cui è assegnato. Se il dipendente viene trasferito in un altro reparto, la sua identificazione non cambia.</p>
 <p>Pertanto:</p>
 <ul>
@@ -1391,7 +1374,7 @@ Importante
 <section id="soluzioni-commentate" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="soluzioni-commentate">Soluzioni commentate</h4>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1400,9 +1383,25 @@ Importante
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><em>Ordine</em> è forte e <em>VoceOrdine</em> è debole. Il numero dell’ordine è un identificatore interno; il progressivo della voce è un discriminante locale. La relazione identificante <em>Comprende</em> ha cardinalità (1,N) sul lato Ordine e (1,1) sul lato VoceOrdine. Ciascuna voce è identificata dall’ordine associato e dal proprio progressivo. Il minimo 1 sul lato Ordine rende totale la partecipazione anche per questa entità.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Nota</span>Esercizio 2
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><em>Veicolo</em> è forte e <em>Fascicolo</em> è debole. La relazione identificante <em>Possiede</em> ha cardinalità (1,1) su entrambi i lati. Non è necessario un discriminante locale, poiché ogni veicolo possiede un unico fascicolo.</p>
 </div>
 </div>
 </div>
@@ -1412,27 +1411,11 @@ Importante
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Nota</span>Esercizio 2
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><em>Veicolo</em> è forte e <em>Fascicolo</em> è debole. La relazione identificante <em>Possiede</em> ha cardinalità (1,1) su entrambi i lati. Non è necessario un discriminante locale, poiché ogni veicolo possiede un unico fascicolo.</p>
-</div>
-</div>
-</div>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
 <span class="screen-reader-only">Nota</span>Esercizio 3
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><em>Libro</em> e <em>Categoria</em> sono entrambe entità forti: possiedono identificatori interni. La relazione <em>Classificazione</em> non è identificante. Le cardinalità sono (1,1) sul lato Libro e (0,N) sul lato Categoria. Il libro può essere identificato attraverso il codice d’inventario, senza conoscere la sua categoria.</p>
 </div>
