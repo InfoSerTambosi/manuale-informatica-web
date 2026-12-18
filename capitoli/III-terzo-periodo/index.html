@@ -36,8 +36,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../capitoli/III-terzo-periodo/01-analisi-url.html" rel="next">
-<link href="../../capitoli/II-secondo-periodo/Database.html" rel="prev">
+<link href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" rel="next">
+<link href="../../capitoli/II-secondo-periodo/chp_Database.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -141,13 +141,13 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../capitoli/II-secondo-periodo/Programmazione.html" class="sidebar-item-text sidebar-link">
+  <a href="../../capitoli/II-secondo-periodo/chp_Programmazione.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Programmazione</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../capitoli/II-secondo-periodo/Database.html" class="sidebar-item-text sidebar-link">
+  <a href="../../capitoli/II-secondo-periodo/chp_Database.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></span></a>
   </div>
 </li>
@@ -164,8 +164,14 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Schema E/R</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../capitoli/III-terzo-periodo/01-analisi-url.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span></a>
   </div>
 </li>
       </ul>
@@ -173,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../summary.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -192,10 +198,14 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Indice</h2>
    
   <ul>
-  <li><a href="#presentazione" id="toc-presentazione" class="nav-link active" data-scroll-target="#presentazione">Presentazione</a></li>
-  <li><a href="#competenze-attese" id="toc-competenze-attese" class="nav-link" data-scroll-target="#competenze-attese">Competenze attese</a></li>
-  <li><a href="#conoscenze" id="toc-conoscenze" class="nav-link" data-scroll-target="#conoscenze">Conoscenze</a></li>
-  <li><a href="#abilità" id="toc-abilità" class="nav-link" data-scroll-target="#abilità">Abilità</a></li>
+  <li><a href="#programma" id="toc-programma" class="nav-link active" data-scroll-target="#programma">Programma</a>
+  <ul class="collapse">
+  <li><a href="#uda-1.3" id="toc-uda-1.3" class="nav-link" data-scroll-target="#uda-1.3">UDA 1.3</a></li>
+  <li><a href="#uda-2.3" id="toc-uda-2.3" class="nav-link" data-scroll-target="#uda-2.3">UDA 2.3</a></li>
+  <li><a href="#uda-3.3" id="toc-uda-3.3" class="nav-link" data-scroll-target="#uda-3.3">UDA 3.3</a></li>
+  <li><a href="#uda-4.3" id="toc-uda-4.3" class="nav-link" data-scroll-target="#uda-4.3">UDA 4.3</a></li>
+  </ul></li>
+  <li><a href="#laboratorio" id="toc-laboratorio" class="nav-link" data-scroll-target="#laboratorio">Laboratorio</a></li>
   </ul>
 </nav>
     </div>
@@ -222,21 +232,125 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>Classe quinta</p>
-<section id="presentazione" class="level2">
-<h2 class="anchored" data-anchor-id="presentazione">Presentazione</h2>
-<p>Introduzione ai contenuti del terzo periodo didattico.</p>
+<section id="programma" class="level2">
+<h2 class="anchored" data-anchor-id="programma">Programma</h2>
+<section id="uda-1.3" class="level3">
+<h3 class="anchored" data-anchor-id="uda-1.3">UDA 1.3</h3>
+<section id="reti" class="level4">
+<h4 class="anchored" data-anchor-id="reti">Reti</h4>
+<ul>
+<li>trasmissione dei dati, reti informatiche, modello Client/Server e P2P</li>
+<li>classificazione delle reti per estensione (LAN, MAN WAN, etc.)</li>
+<li>topologie fisiche di rete (stella, anello, bus, etc.)</li>
+<li>architetture di rete: modelli <em>ISO/OSI</em> e <em>TCP/IP</em></li>
+<li>protocolli di rete,</li>
+<li>la rete Internet e il web (funzionamento, domini, DNS, etc.)</li>
+</ul>
 </section>
-<section id="competenze-attese" class="level2">
-<h2 class="anchored" data-anchor-id="competenze-attese">Competenze attese</h2>
-<p>…</p>
+<section id="ripasso-basi-di-dati" class="level4">
+<h4 class="anchored" data-anchor-id="ripasso-basi-di-dati">Ripasso basi di dati</h4>
+<ul>
+<li>DBMS, basi di dati relazionali e la rappresentazione dei dati (tabelle, record, campi, integrità dei dati, relazioni, etc.)</li>
+<li>l’integrità referenziale.</li>
+</ul>
 </section>
-<section id="conoscenze" class="level2">
-<h2 class="anchored" data-anchor-id="conoscenze">Conoscenze</h2>
-<p>…</p>
+<section id="linguaggio-sql" class="level4">
+<h4 class="anchored" data-anchor-id="linguaggio-sql">Linguaggio SQL</h4>
+<ul>
+<li><p>Caratteristiche generali, identificatori e tipi di dati,</p></li>
+<li><p>DDL (create, drop, alter), DML (insert, delete, update), QL: operazioni relazionali, funzioni di aggregazione, ordinamenti e raggruppamenti, condizioni di ricerca</p></li>
+<li><p>Tipi di dati utilizzabili in SQL (interi, reali, data/ora, booleano, testo, carattere...)</p></li>
+<li><p>Sintassi ed esempi di <em>comandi DDL</em>:</p>
+<ul>
+<li>CREATE, ALTER, DROP</li>
+<li>Vincoli intra-relazionali: PRIMARY KEY, NOT NULL</li>
+<li>Vincoli inter-relazionali: FOREIGN KEY</li>
+</ul></li>
+<li><p>Sintassi ed esempi di <em>comandi DML</em>:</p>
+<ul>
+<li>INSERT, UPDATE, DELETE, SET, ...</li>
+<li>Operatori di confronto (=, &lt;, &gt;, &lt;=, &gt;=) e operatori logici (AND, OR, NOT)</li>
+<li>Clausola WHERE (per DELETE e UPDATE)</li>
+</ul></li>
+</ul>
 </section>
-<section id="abilità" class="level2">
-<h2 class="anchored" data-anchor-id="abilità">Abilità</h2>
-<p>…</p>
+</section>
+<section id="uda-2.3" class="level3">
+<h3 class="anchored" data-anchor-id="uda-2.3">UDA 2.3</h3>
+<section id="linguaggio-sql-1" class="level4">
+<h4 class="anchored" data-anchor-id="linguaggio-sql-1">Linguaggio SQL</h4>
+<ul>
+<li>selezione con SELECT (proiezione, restrizione, prodotto cartesiano, unione tra tabelle compatibili) e clausola DISTINCT</li>
+<li>condizioni WHERE semplici e complesse (AND/OR, BETWEEN, LIKE e caratteri speciali, IS NULL/IS NOT NULL, IN/NOT IN, etc.)</li>
+<li>ordinamento dei risultati ottenuti con una selezione: ORDER BY</li>
+<li>sintassi per la congiunzione tra tabelle attraverso il prodotto cartesiano: INNER JOIN, LEFT JOIN, RIGHT JOIN, etc.</li>
+<li>utilizzo degli ALIAS</li>
+<li>funzioni di aggregazione: COUNT, SUM, MIN, MAX, AVG</li>
+<li>raggruppamenti con GROUP BY e la clausola HAVING</li>
+<li>subqueries e viste.</li>
+</ul>
+</section>
+<section id="progettazione-delle-basi-di-dati" class="level4">
+<h4 class="anchored" data-anchor-id="progettazione-delle-basi-di-dati">Progettazione delle basi di dati</h4>
+<ul>
+<li>il modello concettuale E/R</li>
+<li>esempi di progettazione utilizzando il modello E/R</li>
+<li>derivazione dello schema logico relazionale a partire dallo schema E/R</li>
+<li>normalizzazione del modello relazionale (I, II, III Forma Normale)</li>
+</ul>
+</section>
+</section>
+<section id="uda-3.3" class="level3">
+<h3 class="anchored" data-anchor-id="uda-3.3">UDA 3.3</h3>
+<section id="sistemi-per-la-gestione-automatizzata-dimpresa" class="level4">
+<h4 class="anchored" data-anchor-id="sistemi-per-la-gestione-automatizzata-dimpresa">Sistemi per la gestione automatizzata d’impresa</h4>
+<ul>
+<li>sistemi di gestione e processi aziendali</li>
+<li>pianificazione della produzione: MRP ed MRP2</li>
+<li>gestione dei dati: Repository, Data WareHouse (DWH), DSS e Business Intelligence (BI)</li>
+<li>gestione integrata attraverso i sistemi ERP</li>
+<li>CRM e SCM.</li>
+</ul>
+</section>
+<section id="reti-1" class="level4">
+<h4 class="anchored" data-anchor-id="reti-1">Reti</h4>
+<ul>
+<li>mezzi trasmissivi, dispositivi di rete (hub, switch, router, etc.), reti con VLAN;</li>
+<li>cenni su reti wireless e telefonia cellulare.</li>
+</ul>
+</section>
+</section>
+<section id="uda-4.3" class="level3">
+<h3 class="anchored" data-anchor-id="uda-4.3">UDA 4.3</h3>
+<section id="sicurezza-informatica" class="level4">
+<h4 class="anchored" data-anchor-id="sicurezza-informatica">Sicurezza informatica</h4>
+<ul>
+<li>sicurezza dei sistemi informatici (gestione rischi, sicurezza fisica, sicurezza di dati e programmi, backup e restore, controllo accessi)</li>
+<li>crittografia (storia dei codici, crittografia simmetrica, crittografia asimmetrica)</li>
+<li>firma digitale e PEC</li>
+<li>cenni sulla sicurezza delle reti wireless</li>
+<li>privacy, dati personali e diritto d’autore</li>
+<li>copyright, P2P, Open Source e reati informatici.</li>
+</ul>
+</section>
+</section>
+</section>
+<section id="laboratorio" class="level2">
+<h2 class="anchored" data-anchor-id="laboratorio">Laboratorio</h2>
+<ul>
+<li>richiami su linguaggio HTML e fogli di stile CSS;</li>
+<li>modello <em>Client/Server</em> e funzionamento del Web;</li>
+<li>concetti propedeutici alle web-app: cenni su funzionamento di internet, del web, DNS, pagine statiche e dinamiche, indirizzi IP, modello client/server per applicazioni distribuite, gli URL e le loro componenti fondamentali;</li>
+<li>framework <em>Express.js</em> per la creazione di applicazioni web;</li>
+<li>struttura e organizzazione di una applicazione web con <em>Express.js</em>;</li>
+<li>il middleware in <em>Express.js;</em></li>
+<li>programmazione del backend di un'applicazione web con il framework <em>Express.js;</em></li>
+<li>uso di <em>querystrings</em>, <em>cookies</em> e <em>sessioni</em> nelle applicazioni web<em>;</em></li>
+<li>collegamento di una applicazione web ad un database;</li>
+<li>connessione al database per operazioni CRUD;</li>
+<li>implementazione del modello <em>Master-Detail</em> nelle applicazioni web;</li>
+<li>esercitazioni pratiche che prevedono lo sviluppo di una base di dati e di applicazioni web che si appoggiano al database.</li>
+</ul>
 
 
 </section>
@@ -766,13 +880,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation" aria-label="Pagina">
   <div class="nav-page nav-page-previous">
-      <a href="../../capitoli/II-secondo-periodo/Database.html" class="pagination-link" aria-label="Database">
+      <a href="../../capitoli/II-secondo-periodo/chp_Database.html" class="pagination-link" aria-label="Database">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../capitoli/III-terzo-periodo/01-analisi-url.html" class="pagination-link" aria-label="Analisi di un URL (capitolo di esempio)">
-        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" class="pagination-link" aria-label="Schema E/R">
+        <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Schema E/R</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

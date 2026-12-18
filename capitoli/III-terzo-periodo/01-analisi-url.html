@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>4&nbsp; Analisi di un URL (capitolo di esempio) – Informatica</title>
+<title>5&nbsp; Analisi di un URL (capitolo di esempio) – Informatica</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -72,7 +72,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
 <link href="../../summary.html" rel="next">
-<link href="../../capitoli/III-terzo-periodo/index.html" rel="prev">
+<link href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -124,7 +124,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Attiva/disattiva la barra laterale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/index.html">Terzo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/01-analisi-url.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/index.html">Terzo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/01-analisi-url.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Ricerca" onclick="window.quartoOpenSearch();">
@@ -176,13 +176,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../capitoli/II-secondo-periodo/Programmazione.html" class="sidebar-item-text sidebar-link">
+  <a href="../../capitoli/II-secondo-periodo/chp_Programmazione.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Programmazione</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../capitoli/II-secondo-periodo/Database.html" class="sidebar-item-text sidebar-link">
+  <a href="../../capitoli/II-secondo-periodo/chp_Database.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Database</span></span></a>
   </div>
 </li>
@@ -199,8 +199,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Schema E/R</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../../capitoli/III-terzo-periodo/01-analisi-url.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span></a>
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></span></a>
   </div>
 </li>
       </ul>
@@ -208,7 +214,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../summary.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Summary</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -227,23 +233,23 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <h2 id="toc-title">Indice</h2>
    
   <ul>
-  <li><a href="#anatomia-dellurl" id="toc-anatomia-dellurl" class="nav-link active" data-scroll-target="#anatomia-dellurl"><span class="header-section-number">4.1</span> Anatomia dell’URL</a></li>
-  <li><a href="#analisi-dettagliata-delle-componenti" id="toc-analisi-dettagliata-delle-componenti" class="nav-link" data-scroll-target="#analisi-dettagliata-delle-componenti"><span class="header-section-number">4.2</span> Analisi dettagliata delle componenti</a></li>
-  <li><a href="#decodifica-di-refox_sc_act_title_2" id="toc-decodifica-di-refox_sc_act_title_2" class="nav-link" data-scroll-target="#decodifica-di-refox_sc_act_title_2"><span class="header-section-number">4.3</span> Decodifica di ref=ox_sc_act_title_2</a></li>
-  <li><a href="#una-particolarità-sintattica-interessante" id="toc-una-particolarità-sintattica-interessante" class="nav-link" data-scroll-target="#una-particolarità-sintattica-interessante"><span class="header-section-number">4.4</span> Una particolarità sintattica interessante</a></li>
-  <li><a href="#il-parametro-smid" id="toc-il-parametro-smid" class="nav-link" data-scroll-target="#il-parametro-smid"><span class="header-section-number">4.5</span> Il parametro smid</a></li>
-  <li><a href="#il-parametro-th1" id="toc-il-parametro-th1" class="nav-link" data-scroll-target="#il-parametro-th1"><span class="header-section-number">4.6</span> Il parametro th=1</a></li>
-  <li><a href="#quanto-è-invasivo-questo-tracciamento" id="toc-quanto-è-invasivo-questo-tracciamento" class="nav-link" data-scroll-target="#quanto-è-invasivo-questo-tracciamento"><span class="header-section-number">4.7</span> Quanto è invasivo questo tracciamento?</a></li>
-  <li><a href="#ripulire-lurl" id="toc-ripulire-lurl" class="nav-link" data-scroll-target="#ripulire-lurl"><span class="header-section-number">4.8</span> Ripulire l’URL</a></li>
+  <li><a href="#anatomia-dellurl" id="toc-anatomia-dellurl" class="nav-link active" data-scroll-target="#anatomia-dellurl"><span class="header-section-number">5.1</span> Anatomia dell’URL</a></li>
+  <li><a href="#analisi-dettagliata-delle-componenti" id="toc-analisi-dettagliata-delle-componenti" class="nav-link" data-scroll-target="#analisi-dettagliata-delle-componenti"><span class="header-section-number">5.2</span> Analisi dettagliata delle componenti</a></li>
+  <li><a href="#decodifica-di-refox_sc_act_title_2" id="toc-decodifica-di-refox_sc_act_title_2" class="nav-link" data-scroll-target="#decodifica-di-refox_sc_act_title_2"><span class="header-section-number">5.3</span> Decodifica di ref=ox_sc_act_title_2</a></li>
+  <li><a href="#una-particolarità-sintattica-interessante" id="toc-una-particolarità-sintattica-interessante" class="nav-link" data-scroll-target="#una-particolarità-sintattica-interessante"><span class="header-section-number">5.4</span> Una particolarità sintattica interessante</a></li>
+  <li><a href="#il-parametro-smid" id="toc-il-parametro-smid" class="nav-link" data-scroll-target="#il-parametro-smid"><span class="header-section-number">5.5</span> Il parametro smid</a></li>
+  <li><a href="#il-parametro-th1" id="toc-il-parametro-th1" class="nav-link" data-scroll-target="#il-parametro-th1"><span class="header-section-number">5.6</span> Il parametro th=1</a></li>
+  <li><a href="#quanto-è-invasivo-questo-tracciamento" id="toc-quanto-è-invasivo-questo-tracciamento" class="nav-link" data-scroll-target="#quanto-è-invasivo-questo-tracciamento"><span class="header-section-number">5.7</span> Quanto è invasivo questo tracciamento?</a></li>
+  <li><a href="#ripulire-lurl" id="toc-ripulire-lurl" class="nav-link" data-scroll-target="#ripulire-lurl"><span class="header-section-number">5.8</span> Ripulire l’URL</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/index.html">Terzo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/01-analisi-url.html"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Percorso"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/index.html">Terzo Periodo</a></li><li class="breadcrumb-item"><a href="../../capitoli/III-terzo-periodo/01-analisi-url.html"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></h1>
+<h1 class="title"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Analisi di un URL (capitolo di esempio)</span></h1>
 </div>
 
 
@@ -263,25 +269,25 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Consideriamo il seguente URL di Amazon:</p>
 <p><code>https://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&amp;th=1</code></p>
 <p>È interessante analizzarlo anche dal punto di vista strettamente informatico, perché Amazon utilizza una combinazione di parametri nel percorso (path) e parametri nella query string.</p>
-<section id="anatomia-dellurl" class="level2" data-number="4.1">
-<h2 data-number="4.1" class="anchored" data-anchor-id="anatomia-dellurl"><span class="header-section-number">4.1</span> Anatomia dell’URL</h2>
-<div id="fig-url-anatomia" class="quarto-float quarto-figure quarto-figure-center anchored" alt="URL Amazon con le componenti evidenziate per colore." data-fig-align="center">
+<section id="anatomia-dellurl" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="anatomia-dellurl"><span class="header-section-number">5.1</span> Anatomia dell’URL</h2>
+<div id="fig-url-anatomia" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="URL Amazon con le componenti evidenziate per colore.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-url-anatomia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../../immagini/analisi-url/anatomia-url.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="URL Amazon con le componenti evidenziate per colore.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-url-anatomia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.1: Componenti dell’URL di Amazon.
+Figura&nbsp;5.1: Componenti dell’URL di Amazon.
 </figcaption>
 </figure>
 </div>
 </section>
-<section id="analisi-dettagliata-delle-componenti" class="level2" data-number="4.2">
-<h2 data-number="4.2" class="anchored" data-anchor-id="analisi-dettagliata-delle-componenti"><span class="header-section-number">4.2</span> Analisi dettagliata delle componenti</h2>
+<section id="analisi-dettagliata-delle-componenti" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="analisi-dettagliata-delle-componenti"><span class="header-section-number">5.2</span> Analisi dettagliata delle componenti</h2>
 <div id="tbl-url-componenti" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-url-componenti-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabella&nbsp;4.1: Componenti dell’URL e relativo significato.
+Tabella&nbsp;5.1: Componenti dell’URL e relativo significato.
 </figcaption>
 <div aria-describedby="tbl-url-componenti-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -351,17 +357,17 @@ Tabella&nbsp;4.1: Componenti dell’URL e relativo significato.
 </div>
 <p>Non sono presenti una porta esplicita (viene utilizzata quella predefinita di HTTPS, ossia la 443) né un frammento di navigazione (introdotto normalmente dal carattere #).</p>
 </section>
-<section id="decodifica-di-refox_sc_act_title_2" class="level2" data-number="4.3">
-<h2 data-number="4.3" class="anchored" data-anchor-id="decodifica-di-refox_sc_act_title_2"><span class="header-section-number">4.3</span> Decodifica di ref=ox_sc_act_title_2</h2>
+<section id="decodifica-di-refox_sc_act_title_2" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="decodifica-di-refox_sc_act_title_2"><span class="header-section-number">5.3</span> Decodifica di ref=ox_sc_act_title_2</h2>
 <p>Amazon utilizza i cosiddetti <code>referral tag</code>, o <code>ref tag</code>, per classificare la provenienza del traffico e analizzare i percorsi di navigazione degli utenti all’interno del sito.</p>
-<p>Il codice in questione può essere scomposto come illustrato nella <a href="#fig-url-referral" class="quarto-xref">Figura&nbsp;<span>4.2</span></a>.</p>
-<div id="fig-url-referral" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Scomposizione del codice ox_sc_act_title_2." data-fig-align="center">
+<p>Il codice in questione può essere scomposto come illustrato nella <a href="#fig-url-referral" class="quarto-xref">figura&nbsp;<span>5.2</span></a>.</p>
+<div id="fig-url-referral" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Scomposizione del codice ox_sc_act_title_2.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-url-referral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../../immagini/analisi-url/referral-tag.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="Scomposizione del codice ox_sc_act_title_2.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-url-referral-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.2: Possibile decodifica del referral tag.
+Figura&nbsp;5.2: Possibile decodifica del referral tag.
 </figcaption>
 </figure>
 </div>
@@ -384,7 +390,7 @@ Figura&nbsp;4.2: Possibile decodifica del referral tag.
 <div id="tbl-url-ref" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-url-ref-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabella&nbsp;4.2: Esempi di codici di tracciamento e loro interpretazione.
+Tabella&nbsp;5.2: Esempi di codici di tracciamento e loro interpretazione.
 </figcaption>
 <div aria-describedby="tbl-url-ref-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -421,8 +427,8 @@ Tabella&nbsp;4.2: Esempi di codici di tracciamento e loro interpretazione.
 </figure>
 </div>
 </section>
-<section id="una-particolarità-sintattica-interessante" class="level2" data-number="4.4">
-<h2 data-number="4.4" class="anchored" data-anchor-id="una-particolarità-sintattica-interessante"><span class="header-section-number">4.4</span> Una particolarità sintattica interessante</h2>
+<section id="una-particolarità-sintattica-interessante" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="una-particolarità-sintattica-interessante"><span class="header-section-number">5.4</span> Una particolarità sintattica interessante</h2>
 <p>Benché <code>ref=ox_sc_act_title_2</code> abbia la forma di una coppia chiave-valore, formalmente non è un parametro della query string. Fa parte del path. Possiamo verificarlo molto semplicemente utilizzando <code>JavaScript</code>, attraverso la classe nativa <code>URL</code>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode javascript code-with-copy"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> url <span class="op">=</span> <span class="kw">new</span> <span class="fu">URL</span>(</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"https://www.amazon.it/gp/product/B08N9X5S31/"</span> <span class="op">+</span></span>
@@ -445,23 +451,23 @@ A11IL2PNWYJU7H</code></pre>
 <p>Come puoi vedere, <code>searchParams.get("ref")</code> restituisce <code>null</code>.</p>
 <p>È una precisa scelta architetturale dell’applicazione web di Amazon, non una caratteristica del protocollo HTTP.</p>
 </section>
-<section id="il-parametro-smid" class="level2" data-number="4.5">
-<h2 data-number="4.5" class="anchored" data-anchor-id="il-parametro-smid"><span class="header-section-number">4.5</span> Il parametro smid</h2>
+<section id="il-parametro-smid" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="il-parametro-smid"><span class="header-section-number">5.5</span> Il parametro smid</h2>
 <p><code>smid=A11IL2PNWYJU7H</code></p>
 <p>Identifica il venditore (merchant) associato al prodotto.</p>
 <p>Ricordiamo che uno stesso ASIN può essere associato a offerte commerciali di venditori differenti. Il parametro smid permette ad Amazon di contestualizzare la richiesta rispetto a uno specifico venditore.</p>
 <p>Rimuovendolo potresti quindi visualizzare lo stesso prodotto, ma con condizioni commerciali differenti: prezzo, venditore, disponibilità e spedizione.</p>
 <p>Non lo considererei un puro parametro di tracciamento.</p>
 </section>
-<section id="il-parametro-th1" class="level2" data-number="4.6">
-<h2 data-number="4.6" class="anchored" data-anchor-id="il-parametro-th1"><span class="header-section-number">4.6</span> Il parametro th=1</h2>
+<section id="il-parametro-th1" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="il-parametro-th1"><span class="header-section-number">5.6</span> Il parametro th=1</h2>
 <p><code>th=1</code></p>
 <p>È un parametro frequentemente presente negli URL delle schede prodotto Amazon, associato alla gestione delle varianti del prodotto, per esempio colore, taglia o configurazione.</p>
 <p>Non ho però trovato una specifica ufficiale che consenta di stabilire con certezza il significato esatto del nome <code>th</code> e del relativo valore 1.</p>
 <p>Generalmente è possibile rimuoverlo senza compromettere l’accesso alla scheda del prodotto.</p>
 </section>
-<section id="quanto-è-invasivo-questo-tracciamento" class="level2" data-number="4.7">
-<h2 data-number="4.7" class="anchored" data-anchor-id="quanto-è-invasivo-questo-tracciamento"><span class="header-section-number">4.7</span> Quanto è invasivo questo tracciamento?</h2>
+<section id="quanto-è-invasivo-questo-tracciamento" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="quanto-è-invasivo-questo-tracciamento"><span class="header-section-number">5.7</span> Quanto è invasivo questo tracciamento?</h2>
 <p>Il riferimento <code>ref=ox_sc_act_title_2</code>, preso isolatamente:</p>
 <ul>
 <li>non identifica univocamente l’utente;</li>
@@ -471,20 +477,20 @@ A11IL2PNWYJU7H</code></pre>
 <li>identifica principalmente il contesto di provenienza della navigazione.</li>
 </ul>
 <p>Naturalmente Amazon può correlare questa informazione con altri dati trasmessi dal client (come i cookie di sessione e lo user agent), con informazioni ricavate dalla connessione di rete (come l’indirizzo IP) e con dati elaborati o registrati dal server (come l’identità dell’utente autenticato e il timestamp di ricezione della richiesta).</p>
-<div id="fig-url-dati" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagramma del flusso HTTPS tra browser e server Amazon." data-fig-align="center">
+<div id="fig-url-dati" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Diagramma del flusso HTTPS tra browser e server Amazon.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-url-dati-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../../immagini/analisi-url/client-server.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:80.0%" alt="Diagramma del flusso HTTPS tra browser e server Amazon.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-url-dati-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;4.3: Dati trasmessi dal client e dati ricavati o registrati dal server.
+Figura&nbsp;5.3: Dati trasmessi dal client e dati ricavati o registrati dal server.
 </figcaption>
 </figure>
 </div>
 <p>La rimozione del riferimento elimina quindi una specifica informazione di tracciamento, ma non impedisce il tracciamento complessivo della navigazione.</p>
 </section>
-<section id="ripulire-lurl" class="level2" data-number="4.8">
-<h2 data-number="4.8" class="anchored" data-anchor-id="ripulire-lurl"><span class="header-section-number">4.8</span> Ripulire l’URL</h2>
+<section id="ripulire-lurl" class="level2" data-number="5.8">
+<h2 data-number="5.8" class="anchored" data-anchor-id="ripulire-lurl"><span class="header-section-number">5.8</span> Ripulire l’URL</h2>
 <p>URL originale:</p>
 <p><a href="https://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&amp;th=1" class="uri">https://www.amazon.it/gp/product/B08N9X5S31/ref=ox_sc_act_title_2?smid=A11IL2PNWYJU7H&amp;th=1</a></p>
 <p>URL senza riferimento di tracciamento e flag th:</p>
@@ -1022,13 +1028,13 @@ Figura&nbsp;4.3: Dati trasmessi dal client e dati ricavati o registrati dal serv
   </script>
 <nav class="page-navigation" aria-label="Pagina">
   <div class="nav-page nav-page-previous">
-      <a href="../../capitoli/III-terzo-periodo/index.html" class="pagination-link" aria-label="Terzo Periodo">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Terzo Periodo</span>
+      <a href="../../capitoli/III-terzo-periodo/chp_Schema-ER.html" class="pagination-link" aria-label="Schema E/R">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Schema E/R</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../../summary.html" class="pagination-link" aria-label="Summary">
-        <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Summary</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Summary</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
